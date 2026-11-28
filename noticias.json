@@ -2,6 +2,45 @@
   "noticias": [
     {
       "categoria": "Lançamentos",
+      "titulo": "Novo Zeekr 8X elétrico tem cara de Rolls Royce e 912 cv de potência",
+      "resumo": "SUV elétrico com mais de 5 metros de comprimento terá opções de cinco ou seis lugares; bateria deve passar dos 100 kWh",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/noticias/zeekr-8x-eletrico-suv-912-cv/",
+      "data": "2026-11-28T13:21:28+00:00",
+      "imagem": "https://images.unsplash.com/photo-1562911791-c7a97b729ec5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTZ8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk1ODcyMjg1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Tim Meyer",
+      "credito_link": "https://unsplash.com/@timmeyer?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Lançamentos",
+      "titulo": "VW T-Cross elétrico R-Line quebra ‘regra’ da versão com motor de 226 cv do ID.Polo GTI",
+      "resumo": "SUV elétrico recebe motor com até 226 cv e detalhes visuais exclusivos, mas também há uma versão mais mansa para quem não quer correr e gastar tanto",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/carros-eletricos/vw-id-cross-r-line-suv-eletrico-europa/",
+      "data": "2026-11-28T12:00:01+00:00",
+      "imagem": "https://images.unsplash.com/photo-1762170904867-eda21916d7ec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8M3x8c3BvcnRzJTIwY2FyfGVufDB8MHx8fDE3OTU4NzIyODV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "majed swan",
+      "credito_link": "https://unsplash.com/@majedswan?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Lançamentos",
+      "titulo": "O que fazer se o carro ficar preso em uma rua alagada e a água entrar no motor?",
+      "resumo": "Profundidade, correnteza e características do carro definem o risco; veja o que dizem os Bombeiros e a Defesa Civil",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/auto-servico/carro-preso-rua-alagada/",
+      "data": "2026-11-28T10:00:44+00:00",
+      "imagem": "https://images.unsplash.com/photo-1485291571150-772bcfc10da5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjF8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk1ODcyMjg1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Samuele Errico Piccarini",
+      "credito_link": "https://unsplash.com/@samuele_piccarini?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Lançamentos",
       "titulo": "Cassação da CNH: o que faz o motorista perder a habilitação e como voltar a dirigir?",
       "resumo": "A cassação não depende de pontos, mas de situações específicas previstas no CTB; saiba quais são",
       "fonte": "Quatro Rodas",
@@ -79,19 +118,6 @@
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     },
     {
-      "categoria": "Lançamentos",
-      "titulo": "VW Golf GTI 1976 tem câmbio manual e 325 cv como presente de aniversário de 50 anos",
-      "resumo": "O nome pode confundir, mas trata-se de um Golf GTI 2026 com reverências ao passado para nenhum entusiasta colocar defeito",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/noticias/vw-golf-gti-1976-tem-cambio-manual-e-325-cv-como-presente-de-aniversario-de-50-anos/",
-      "data": "2026-11-27T19:00:10+00:00",
-      "imagem": "https://images.unsplash.com/photo-1519440862171-af26cf8c2a85?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjZ8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk1Njk0Mzk0fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Yuriy Bogdanov",
-      "credito_link": "https://unsplash.com/@profepix?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
       "categoria": "Supercarros",
       "titulo": "Jeep terá ajuda chinesa para brigar com SUVs da BYD e GWM",
       "resumo": "Parceria com a Dongfeng renderá novos SUVs eletrificados a partir de 2027, com exportações previstas para a América Latina e Europa",
@@ -105,19 +131,6 @@
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     },
     {
-      "categoria": "Lançamentos",
-      "titulo": "Nissan NX7 é uma ‘resposta chinesa aos chineses’ e pode vir ao Brasil até 2028",
-      "resumo": "SUV híbrido nasce pela parceria entre Nissan e Dongfeng, tem autonomia combinada de até 1.666 km e compartimento com refrigeração e aquecimento",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/noticias/nissan-nx7-e-uma-resposta-chinesa-aos-chineses-e-pode-vir-ao-brasil-ate-2028/",
-      "data": "2026-11-27T16:11:25+00:00",
-      "imagem": "https://images.unsplash.com/photo-1571607388263-1044f9ea01dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjB8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk1Njk0Mzk0fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Felipe Simo",
-      "credito_link": "https://unsplash.com/@felipesimo?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
       "categoria": "Supercarros",
       "titulo": "GWM Ora 5 elétrico ganha nova versão mais barata que Jeep Avenger completo",
       "resumo": "Nova versão de entrada tem bateria de 45,3 kWh e 177 cv, chega em janeiro e custa R$ 5.500 a menos um Avenger Limited com teto solar",
@@ -127,19 +140,6 @@
       "imagem": "https://images.unsplash.com/photo-1592853625601-bb9d23da12fc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTV8fHN1cGVyY2FyfGVufDB8MHx8fDE3OTU2OTQzOTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "credito": "Kahl Orr",
       "credito_link": "https://unsplash.com/@kahlorr?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Lançamentos",
-      "titulo": "GWM Ora 5 de entrada reduz bateria e potência para ficar R$ 16.000 mais barato",
-      "resumo": "SUV elétrico mais barato do Brasil, o Ora 5 BEV45 troca bateria e passa dos 204 cv para 177 cv, e custa R$ 149.990",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/carros-eletricos/gwm-ora-5-de-entrada-reduz-bateria-e-potencia-para-ficar-r-16-000-mais-barato/",
-      "data": "2026-11-27T14:00:02+00:00",
-      "imagem": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTF8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk1Njk0Mzk0fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Stefan Rodriguez",
-      "credito_link": "https://unsplash.com/@stefantakespictures?utm_source=cx_car_noticias&utm_medium=referral",
       "fonte_foto": "Unsplash",
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     },
