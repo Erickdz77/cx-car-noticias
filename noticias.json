@@ -2,6 +2,32 @@
   "noticias": [
     {
       "categoria": "Lançamentos",
+      "titulo": "Por que pneus novos têm ‘pelinhos’ de borracha e qual a sua função no carro?",
+      "resumo": "Entenda como o processo de fabricação cria os filamentos na borracha e descubra se eles impactam a segurança",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/auto-servico/por-que-pneus-novos-tem-pelinhos-de-borracha-e-qual-a-sua-funcao-no-carro/",
+      "data": "2026-11-28T23:42:27+00:00",
+      "imagem": "https://images.unsplash.com/photo-1562911791-c7a97b729ec5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTZ8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk1Nzg1OTIzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Tim Meyer",
+      "credito_link": "https://unsplash.com/@timmeyer?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Lançamentos",
+      "titulo": "Por que o retrovisor direito faz os objetos parecerem menores nos carros?",
+      "resumo": "Espelho convexo abre o campo de visão para eliminar pontos cegos, mas distorce a percepção de distância e exige atenção extra nas trocas de faixa.",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/auto-servico/retrovisor-direito-objetos-menores-espelho-convexo/",
+      "data": "2026-11-28T23:26:57+00:00",
+      "imagem": "https://images.unsplash.com/photo-1708516893277-232fb2bfb198?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8Mjd8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk1Nzg1OTIzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Adrian Newell",
+      "credito_link": "https://unsplash.com/@anewevisual?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Lançamentos",
       "titulo": "Como uma fábrica de móveis criou o MP Lafer, a primeira réplica do Brasil",
       "resumo": "Bem projetada e executada com esmero, a primeira réplica nacional chegou na hora certa para conquistar entusiastas fervorosos no Brasil e no mundo",
       "fonte": "Quatro Rodas",
@@ -105,19 +131,6 @@
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     },
     {
-      "categoria": "Lançamentos",
-      "titulo": "VW T-Cross elétrico R-Line quebra ‘regra’ da versão com motor de 226 cv do ID.Polo GTI",
-      "resumo": "SUV elétrico recebe motor com até 226 cv e detalhes visuais exclusivos, mas também há uma versão mais mansa para quem não quer correr e gastar tanto",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/carros-eletricos/vw-id-cross-r-line-suv-eletrico-europa/",
-      "data": "2026-11-28T12:00:01+00:00",
-      "imagem": "https://images.unsplash.com/photo-1762170904867-eda21916d7ec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8M3x8c3BvcnRzJTIwY2FyfGVufDB8MHx8fDE3OTU4NzIyODV8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "majed swan",
-      "credito_link": "https://unsplash.com/@majedswan?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
       "categoria": "Supercarros",
       "titulo": "Primeiras impressões VW Tempest: sucesso de vendas significa carro bom?",
       "resumo": "Antes de chegar às lojas, a Volkswagen Caminhões e Ônibus vendeu 2 mil unidades, mas ninguém tinha andado (ainda)",
@@ -140,19 +153,6 @@
       "imagem": "https://images.unsplash.com/photo-1502161254066-6c74afbf07aa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTZ8fHN1cGVyY2FyfGVufDB8MHx8fDE3OTU4MTc1NjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "credito": "Blake Meyer",
       "credito_link": "https://unsplash.com/@artisan_100?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Lançamentos",
-      "titulo": "O que fazer se o carro ficar preso em uma rua alagada e a água entrar no motor?",
-      "resumo": "Profundidade, correnteza e características do carro definem o risco; veja o que dizem os Bombeiros e a Defesa Civil",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/auto-servico/carro-preso-rua-alagada/",
-      "data": "2026-11-28T10:00:44+00:00",
-      "imagem": "https://images.unsplash.com/photo-1485291571150-772bcfc10da5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjF8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk1ODcyMjg1fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Samuele Errico Piccarini",
-      "credito_link": "https://unsplash.com/@samuele_piccarini?utm_source=cx_car_noticias&utm_medium=referral",
       "fonte_foto": "Unsplash",
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     }
