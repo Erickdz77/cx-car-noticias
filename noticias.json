@@ -2,6 +2,32 @@
   "noticias": [
     {
       "categoria": "Lançamentos",
+      "titulo": "CNH B: o que é possível dirigir além dos carros de passeio?",
+      "resumo": "Peso bruto total, lotação e reboque definem o que a CNH B permite; saiba como conferir os dados no CRLV-e",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/auto-servico/cnh-b-o-que-e-possivel-dirigir/",
+      "data": "2026-11-30T00:00:20+00:00",
+      "imagem": "https://images.unsplash.com/photo-1508974239320-0a029497e820?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTd8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk1OTc4NzE0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Yuvraj Singh",
+      "credito_link": "https://unsplash.com/@yxvi?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Lançamentos",
+      "titulo": "Honda Civic G10 vale a pena usado? Veja versões, defeitos comuns e o que dizem os donos",
+      "resumo": "Substituído pelo City, Honda Civic usado se destaca pela qualidade e robustez, além da facilidade de revenda e baixa desvalorização",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/carros-usados/honda-civic-g10-usado-versoes-defeitos/",
+      "data": "2026-11-29T23:00:02+00:00",
+      "imagem": "https://images.unsplash.com/photo-1553440569-bcc63803a83d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjJ8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk1OTc4NzE0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Håkon Sataøen",
+      "credito_link": "https://unsplash.com/@haakon?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Lançamentos",
       "titulo": "Ferrari 296 ganha versões Challenge Stradale e Evo sem sistema híbrido e 140 kg mais leves",
       "resumo": "Novas configurações para rua e pista trocam assistência elétrica pelo motor V6 3.0 biturbo puro de até 700 cv e ampliam a carga aerodinâmica",
       "fonte": "Quatro Rodas",
@@ -10,6 +36,19 @@
       "imagem": "https://images.unsplash.com/photo-1532581140115-3e355d1ed1de?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTl8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk1ODM4NjIzfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "credito": "Kevin Bhagat",
       "credito_link": "https://unsplash.com/@kevnbhagat?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Supercarros",
+      "titulo": "De volta ao Brasil, GR Corolla fica mais barato e mais forte",
+      "resumo": "Hot hatch da Toyota chega em novo lote de 99 unidades por R$ 399.990, com mais torque e câmbio exclusivamente manual",
+      "fonte": "Motor1 Brasil",
+      "link": "https://motor1.uol.com.br/news/817131/gr-corolla-volta-mais-barato/",
+      "data": "2026-11-29T17:49:43+00:00",
+      "imagem": "https://images.unsplash.com/photo-1766353134008-bb3b8b99ddd2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8M3x8c3VwZXJjYXJ8ZW58MHwwfHx8MTc5NTk3ODcxNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Paul Lichtblau",
+      "credito_link": "https://unsplash.com/@laup?utm_source=cx_car_noticias&utm_medium=referral",
       "fonte_foto": "Unsplash",
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     },
@@ -92,19 +131,6 @@
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     },
     {
-      "categoria": "Lançamentos",
-      "titulo": "Hyundai Mercury terá troca de bateria e é o próximo elétrico da marca para a China",
-      "resumo": "Conceito faz parte de um plano da Hyundai para o mercado chinês, no qual prevê o lançamento de mais modelos com conceito de planetas",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/noticias/hyundai-mercury-suv-eletrico/",
-      "data": "2026-11-29T13:10:52+00:00",
-      "imagem": "https://images.unsplash.com/photo-1773866117133-c0b3c85e2af1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8Nnx8c3BvcnRzJTIwY2FyfGVufDB8MHx8fDE3OTU4Mzg2MjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Tyler H",
-      "credito_link": "https://unsplash.com/@tyler_excellent_photography?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
       "categoria": "Supercarros",
       "titulo": "Especial de aniversário, VW Golf GTI 1976 é um verdadeiro GTI com câmbio manual, mas para poucos",
       "resumo": "Para o aniversário de 50 anos, a VW traz de volta o câmbio manual, mas com apenas 1.976 unidades numeradas",
@@ -118,19 +144,6 @@
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     },
     {
-      "categoria": "Lançamentos",
-      "titulo": "VW terá novas picapes e até híbrido no Brasil em 2027; descubra seus futuros lançamentos",
-      "resumo": "Modelos como Tukan, Amarok e SUV híbrido já estão confirmados, mas ainda há mais segredos guardados pela marca - que podem incluir um compacto chinês",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/carros-eletricos/vw-tera-novas-picapes-e-ate-hibrido-no-brasil-ate-2027-descubra-seus-futuros-lancamentos/",
-      "data": "2026-11-29T12:37:24+00:00",
-      "imagem": "https://images.unsplash.com/photo-1542362567-b07e54358753?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8Mnx8c3BvcnRzJTIwY2FyfGVufDB8MHx8fDE3OTU4Mzg2MjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Olav Tvedt",
-      "credito_link": "https://unsplash.com/@olav_tvedt?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
       "categoria": "Supercarros",
       "titulo": "Teste: Hyundai Creta 1.6 TGDI N-Line resolve maior problema da versão, mas cria outro",
       "resumo": "Troca do antigo 1.0 turbo por um 1.6 de 176 cv transforma a experiência ao volante, mas cobra demais por isso",
@@ -140,19 +153,6 @@
       "imagem": "https://images.unsplash.com/photo-1571607388263-1044f9ea01dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTd8fHN1cGVyY2FyfGVufDB8MHx8fDE3OTU5Nzg3MTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "credito": "Felipe Simo",
       "credito_link": "https://unsplash.com/@felipesimo?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Supercarros",
-      "titulo": "BYD negocia compra da antiga fábrica do Smart, na França",
-      "resumo": "Unidade hoje faz o jipão Ineos Grenadier, que terá sua produção transferida para os EUA",
-      "fonte": "Motor1 Brasil",
-      "link": "https://motor1.uol.com.br/news/817103/byd-quer-ex-fabrica-smart/",
-      "data": "2026-11-28T16:01:00+00:00",
-      "imagem": "https://images.unsplash.com/photo-1584345604476-8ec5e12e42dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjV8fHN1cGVyY2FyfGVufDB8MHx8fDE3OTU4MTc1NjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Meritt Thomas",
-      "credito_link": "https://unsplash.com/@merittthomas?utm_source=cx_car_noticias&utm_medium=referral",
       "fonte_foto": "Unsplash",
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     }
