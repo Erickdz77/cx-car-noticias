@@ -2,6 +2,19 @@
   "noticias": [
     {
       "categoria": "Lançamentos",
+      "titulo": "Quando o motorista é obrigado a parar na preferência do pedestre e qual é a multa?",
+      "resumo": "Pedestre que já começou a atravessar tem preferência mesmo se o sinal abrir para os carros; entenda as regras",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/auto-servico/quando-motorista-obrigado-parar-preferencia-pedestre-qual-multa/",
+      "data": "2026-11-30T10:00:21+00:00",
+      "imagem": "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTR8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk2MDMzNDU4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Aaron Huber",
+      "credito_link": "https://unsplash.com/@aahubs?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Lançamentos",
       "titulo": "CNH B: o que é possível dirigir além dos carros de passeio?",
       "resumo": "Peso bruto total, lotação e reboque definem o que a CNH B permite; saiba como conferir os dados no CRLV-e",
       "fonte": "Quatro Rodas",
@@ -114,19 +127,6 @@
       "imagem": "https://images.unsplash.com/photo-1542362567-b07e54358753?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MXx8c3VwZXJjYXJ8ZW58MHwwfHx8MTc5NTk3ODcxNHww&ixlib=rb-4.1.0&q=80&w=1080",
       "credito": "Olav Tvedt",
       "credito_link": "https://unsplash.com/@olav_tvedt?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Lançamentos",
-      "titulo": "Problemas de saúde podem impedir a renovação da CNH? Entenda o que o exame avalia",
-      "resumo": "Visão, audição, pressão arterial, coração, epilepsia e sono têm critérios próprios no exame da CNH; veja o que diz a regra",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/auto-servico/problemas-saude-podem-impedir-renovacao-cnh-entenda-exame-avalia/",
-      "data": "2026-11-29T13:11:51+00:00",
-      "imagem": "https://images.unsplash.com/photo-1508974239320-0a029497e820?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTd8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk1ODM4NjIzfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Yuvraj Singh",
-      "credito_link": "https://unsplash.com/@yxvi?utm_source=cx_car_noticias&utm_medium=referral",
       "fonte_foto": "Unsplash",
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     },
