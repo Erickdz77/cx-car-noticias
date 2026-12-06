@@ -1,6 +1,19 @@
 {
   "noticias": [
     {
+      "categoria": "Lançamentos",
+      "titulo": "Pneu furou na estrada? Aprenda a trocar o estepe com segurança",
+      "resumo": "Antes de pegar o macaco, há decisões sobre onde parar e como sinalizar que podem evitar um acidente e uma multa grave",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/auto-servico/pneu-furou-aprenda-trocar-estepe/",
+      "data": "2026-12-06T00:00:03+00:00",
+      "imagem": "https://images.unsplash.com/photo-1583427053896-00378e61e661?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTV8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk2NTM0ODM2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Joshua Koblin",
+      "credito_link": "https://unsplash.com/@joshkoblin?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
       "categoria": "Supercarros",
       "titulo": "Semana Motor1.com: BYD Dolphin híbrido, início da produção de Fiat Argo X e Toyota Hilux e mais",
       "resumo": "BYD confirma a Mako, VW confirma T-Roc híbrido flex, Fiat Fastback zera no Latin NCAP, flagra de moto da Bajaj e Chevrolet Joy EV",
@@ -140,19 +153,6 @@
       "imagem": "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTN8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk2NDkyNDg1fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "credito": "Aaron Huber",
       "credito_link": "https://unsplash.com/@aahubs?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Lançamentos",
-      "titulo": "Modificar o carro: o que precisa de autorização e de certificado de segurança?",
-      "resumo": "Suspensão, rodas, GNV, cor e kit visual seguem regras diferentes; veja o que exige autorização prévia, inspeção e atualização do documento",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/auto-servico/modificar-carro-o-que-precisa-autorizacao-e-certificado-de-seguranca/",
-      "data": "2026-12-05T00:00:28+00:00",
-      "imagem": "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8NXx8c3BvcnRzJTIwY2FyfGVufDB8MHx8fDE3OTY0MzA3MDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Peter Broomfield",
-      "credito_link": "https://unsplash.com/@peterbroomfield?utm_source=cx_car_noticias&utm_medium=referral",
       "fonte_foto": "Unsplash",
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     }
