@@ -2,6 +2,58 @@
   "noticias": [
     {
       "categoria": "Lançamentos",
+      "titulo": "O motivo que fez a Stellantis voltar atrás e desenvolver um novo motor Hemi V8",
+      "resumo": "Pressão de clientes tradicionais e rivais como Ford F-150 e Chevrolet Silverado leva grupo a investir em nova família oito cilindros para Dodge e Ram",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/noticias/stellantis-novo-hemi-v8-ram-1500/",
+      "data": "2026-12-09T12:00:52+00:00",
+      "imagem": "https://images.unsplash.com/photo-1592853625601-bb9d23da12fc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjN8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk2NzQyNzY4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Kahl Orr",
+      "credito_link": "https://unsplash.com/@kahlorr?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Supercarros",
+      "titulo": "Nissan NX7: dirigimos o SUV híbrido que precisa chegar ao Brasil para brigar com BYD, GWM e Geely",
+      "resumo": "SUV PHEV mira certinho para o sucesso de Geely, BYD e GWM por aqui, mas deve ser algo apenas para 2028",
+      "fonte": "Motor1 Brasil",
+      "link": "https://motor1.uol.com.br/features/817119/impressoes-nissan-nx7-hibrido-brasil/",
+      "data": "2026-12-09T12:00:00+00:00",
+      "imagem": "https://images.unsplash.com/photo-1553440569-bcc63803a83d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8OXx8c3VwZXJjYXJ8ZW58MHwwfHx8MTc5Njc0Mjc2OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Håkon Sataøen",
+      "credito_link": "https://unsplash.com/@haakon?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Supercarros",
+      "titulo": "Quanto de Citroën C3 e Jeep Avenger tem no novo Fiat Argo X?",
+      "resumo": "Hatch mistura componentes dos compactos franceses com soluções mais sofisticadas presentes no SUV da Jeep",
+      "fonte": "Motor1 Brasil",
+      "link": "https://motor1.uol.com.br/news/818111/fiat-argo-c3-avenger-analise/",
+      "data": "2026-12-09T11:01:00+00:00",
+      "imagem": "https://images.unsplash.com/photo-1592853625601-bb9d23da12fc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTV8fHN1cGVyY2FyfGVufDB8MHx8fDE3OTY3NDI3Njh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Kahl Orr",
+      "credito_link": "https://unsplash.com/@kahlorr?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Lançamentos",
+      "titulo": "Carro financiado: o que é gravame e como verificar antes de comprar",
+      "resumo": "Saiba onde consultar o gravame e por que a quitação não basta para liberar o carro",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/auto-servico/carro-financiado-gravame-como-verificar/",
+      "data": "2026-12-09T10:00:44+00:00",
+      "imagem": "https://images.unsplash.com/photo-1583427053896-00378e61e661?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTV8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk2NzQyNzY4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Joshua Koblin",
+      "credito_link": "https://unsplash.com/@joshkoblin?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Lançamentos",
       "titulo": "Renovação automática da CNH aos 50 e 70 anos: saiba o que muda nos exames médicos obrigatórios com a nova lei federal",
       "resumo": "Lei federal publicada em junho de 2026 não impõe limite de idade, mas preserva os prazos de avaliação de acordo com a faixa etária",
       "fonte": "Quatro Rodas",
@@ -79,19 +131,6 @@
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     },
     {
-      "categoria": "Lançamentos",
-      "titulo": "Fiat Argo X Drive: como é a única versão que custa menos de R$ 90.000",
-      "resumo": "Versão de entrada Drive 1.0 MT tem desconto de R$ 3.000 no lançamento, mantém motor Firefly de 75 cv e inclui pacote ADAS de série com frenagem autônoma",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/noticias/fiat-argo-x-drive-1-0-mt-preco-equipamentos-ficha-tecnica/",
-      "data": "2026-12-08T17:02:56+00:00",
-      "imagem": "https://images.unsplash.com/photo-1592853625511-ad0edcc69c07?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjR8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk2Nzc5MzU1fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Kahl Orr",
-      "credito_link": "https://unsplash.com/@kahlorr?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
       "categoria": "Supercarros",
       "titulo": "M1 nas lojas: o que GWM Ora 5 BEV45 perdeu para ficar R$ 20 mil mais barato?",
       "resumo": "Versão de entrada abre mão de 13 kWh de bateria e itens de luxo, mas ainda é mais sofisticada que muito SUV compacto",
@@ -114,45 +153,6 @@
       "imagem": "https://images.unsplash.com/photo-1611740801331-d8b5d6962822?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjJ8fHN1cGVyY2FyfGVufDB8MHx8fDE3OTY3NzkzNTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "credito": "Media Studio Hong Kong",
       "credito_link": "https://unsplash.com/@mediastudiohk?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Lançamentos",
-      "titulo": "Fiat Argo X: nova geração do hatch é híbrida e parte dos R$ 92.990",
-      "resumo": "Hatch compacto aposta em visual moderno/retrô contra a vasta concorrência - que pode ser interna",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/noticias/fiat-argo-x-nova-geracao-do-hatch-e-hibri-e-parte-dos-r-92-990/",
-      "data": "2026-12-08T15:25:52+00:00",
-      "imagem": "https://images.unsplash.com/photo-1532581140115-3e355d1ed1de?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTl8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk2Nzc5MzU1fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Kevin Bhagat",
-      "credito_link": "https://unsplash.com/@kevnbhagat?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Supercarros",
-      "titulo": "Shineray passa de 11 mil emplacamentos em novembro, mas vê participação no mercado cair",
-      "resumo": "Marca fecha os 11 meses de 2026 com 129.698 motos emplacadas e 5,95% de participação, na terceira posição do ranking nacional",
-      "fonte": "Motor1 Brasil",
-      "link": "https://motor1.uol.com.br/news/818085/shineray-vendas-novembro-2026-brasil/",
-      "data": "2026-12-08T15:21:53+00:00",
-      "imagem": "https://images.unsplash.com/photo-1519440862171-af26cf8c2a85?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjV8fHN1cGVyY2FyfGVufDB8MHx8fDE3OTY3NzkzNTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Yuriy Bogdanov",
-      "credito_link": "https://unsplash.com/@profepix?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Supercarros",
-      "titulo": "Oficial: BMW vai produzir a nova F 450 GS no Brasil a partir de 2027",
-      "resumo": "Marca anuncia R$ 100 milhões na fábrica de Manaus até 2029; aventureira de 420 cm³ e 48 cv estreia a linha F de entrada no país",
-      "fonte": "Motor1 Brasil",
-      "link": "https://motor1.uol.com.br/news/818083/bmw-f450gs-nacional-2027-data/",
-      "data": "2026-12-08T15:11:03+00:00",
-      "imagem": "https://images.unsplash.com/photo-1571607388263-1044f9ea01dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTl8fHN1cGVyY2FyfGVufDB8MHx8fDE3OTY3NzkzNTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Felipe Simo",
-      "credito_link": "https://unsplash.com/@felipesimo?utm_source=cx_car_noticias&utm_medium=referral",
       "fonte_foto": "Unsplash",
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     }
