@@ -2,6 +2,45 @@
   "noticias": [
     {
       "categoria": "Lançamentos",
+      "titulo": "Diabetes, epilepsia e apneia do sono: como essas doenças afetam a CNH?",
+      "resumo": "Ter diabetes, epilepsia ou apneia não impede, por si só, de tirar ou renovar a CNH; entenda o que o exame médico avalia",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/auto-servico/diabetes-epilepsia-apneia-do-sono-afetam-cnh/",
+      "data": "2026-12-13T00:00:39+00:00",
+      "imagem": "https://images.unsplash.com/photo-1485291571150-772bcfc10da5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjB8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk3MTQ5MDI0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Samuele Errico Piccarini",
+      "credito_link": "https://unsplash.com/@samuele_piccarini?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Lançamentos",
+      "titulo": "Toyota SW4 2027? Oficina transforma SUV com visual da nova Hilux",
+      "resumo": "Preparadora indiana aproveitou um exemplar da segunda geração do SUV para instalar componentes da nova Hilux e antecipar o visual previsto para o modelo em 2027",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/noticias/toyota-sw4-2027-oficina-transforma-suv-com-visual-da-nova-hilux/",
+      "data": "2026-12-12T23:54:32+00:00",
+      "imagem": "https://images.unsplash.com/photo-1592853625601-bb9d23da12fc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjN8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk3MTQ5MDI0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Kahl Orr",
+      "credito_link": "https://unsplash.com/@kahlorr?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Lançamentos",
+      "titulo": "Por que os carros esportivos costumam ter suspensão mais dura?",
+      "resumo": "Rigidez reduz rolagem da carroceria em curvas lisas, mas faz pneu quicar em pisos ruins e exige atenção às regras do Contran",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/auto-servico/suspensao-rigida-carros-esportivos-estabilidade-contran/",
+      "data": "2026-12-12T20:00:36+00:00",
+      "imagem": "https://images.unsplash.com/photo-1555215695-3004980ad54e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MzB8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk3MTQ5MDI0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Jon Koop",
+      "credito_link": "https://unsplash.com/@jon_koop?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Lançamentos",
       "titulo": "Como a inteligência artificial já está dentro dos carros modernos – e o que ela faz por você",
       "resumo": "Mais inteligentes, seguros e conectados, os carros estão sendo transformados pela Inteligência Artificial, redefinindo a nossa relação com os automóveis",
       "fonte": "Quatro Rodas",
@@ -66,19 +105,6 @@
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     },
     {
-      "categoria": "Lançamentos",
-      "titulo": "Projeto de lei dos EUA mira carros chineses e pode atingir Mercedes, Volvo e Polestar",
-      "resumo": "Proposta prevê restrições a veículos, softwares e componentes ligados à China, mas critérios de participação acionária atingem fabricantes tradicionais",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/noticias/projeto-de-lei-dos-eua-mira-carros-chineses-e-pode-atingir-mercedes-volvo-e-polestar/",
-      "data": "2026-12-12T13:00:56+00:00",
-      "imagem": "https://images.unsplash.com/photo-1562911791-c7a97b729ec5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTZ8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk3MTAyNzQ4fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Tim Meyer",
-      "credito_link": "https://unsplash.com/@timmeyer?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
       "categoria": "Supercarros",
       "titulo": "VAMMO investe R$ 80 milhões para adaptar motos elétricas ao Brasil",
       "resumo": "Laboratório com 20 engenheiros reforça chassi, motor e eletrônica; marca já montou mais de 11,5 mil unidades em Manaus (AM)",
@@ -88,19 +114,6 @@
       "imagem": "https://images.unsplash.com/photo-1584345604476-8ec5e12e42dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjR8fHN1cGVyY2FyfGVufDB8MHx8fDE3OTcxMDI3NDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "credito": "Meritt Thomas",
       "credito_link": "https://unsplash.com/@merittthomas?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Lançamentos",
-      "titulo": "BYD Seal 06 perde até 53% da potência após atualização remota e revolta donos na China",
-      "resumo": "Proprietários na China relatam queda de até 53% na potência indicada no painel após atualizações, enquanto a BYD ainda não apresenta explicações sobre o caso",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/noticias/byd-seal-06-perde-potencia-atualizacao-remota-china/",
-      "data": "2026-12-12T12:00:04+00:00",
-      "imagem": "https://images.unsplash.com/photo-1571607388263-1044f9ea01dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjF8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk3MTAyNzQ4fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Felipe Simo",
-      "credito_link": "https://unsplash.com/@felipesimo?utm_source=cx_car_noticias&utm_medium=referral",
       "fonte_foto": "Unsplash",
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     },
@@ -127,19 +140,6 @@
       "imagem": "https://images.unsplash.com/photo-1708516893277-232fb2bfb198?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8Mjd8fHN1cGVyY2FyfGVufDB8MHx8fDE3OTcxMDI3NDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "credito": "Adrian Newell",
       "credito_link": "https://unsplash.com/@anewevisual?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Lançamentos",
-      "titulo": "O que significam os números e letras escritos na lateral do pneu?",
-      "resumo": "Os números e letras gravados na borracha dizem se o pneu é compatível com o carro, quanto peso suporta e quando foi fabricado",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/auto-servico/o-que-significam-numeros-letras-lateral-pneu/",
-      "data": "2026-12-12T10:00:11+00:00",
-      "imagem": "https://images.unsplash.com/photo-1502161254066-6c74afbf07aa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8Mjh8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk3MTAyNzQ4fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Blake Meyer",
-      "credito_link": "https://unsplash.com/@artisan_100?utm_source=cx_car_noticias&utm_medium=referral",
       "fonte_foto": "Unsplash",
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     },
