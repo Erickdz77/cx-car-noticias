@@ -2,6 +2,58 @@
   "noticias": [
     {
       "categoria": "Lançamentos",
+      "titulo": "Nissan Skyline está de volta com motor V6 biturbo, tração traseira e câmbio manual",
+      "resumo": "Sedã esportivo resgata lanternas de quatro anéis, emblema “S” no capô e usa o mesmo 3.0 biturbo de mais de 400 cv do Nissan Z",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/noticias/nissan-skyline-volta-motor-v6-biturbo-cambio-manual/",
+      "data": "2026-12-14T12:13:24+00:00",
+      "imagem": "https://images.unsplash.com/photo-1555215695-3004980ad54e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MzB8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk3MjUzNzg2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Jon Koop",
+      "credito_link": "https://unsplash.com/@jon_koop?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Lançamentos",
+      "titulo": "Fiat Argo X tem boas sacadas e é o melhor compacto da Stellantis no Brasil",
+      "resumo": "Compacto tem a melhor dirigibilidade entre seus \"parentes\", com suspensão robusta e bom desempenho; mas consumo não se destaca",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/testes/fiat-argo-x-tem-boas-sacadas-e-e-o-melhor-compacto-da-stellantis-no-brasil/",
+      "data": "2026-12-14T12:00:01+00:00",
+      "imagem": "https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8NHx8c3BvcnRzJTIwY2FyfGVufDB8MHx8fDE3OTcyNTM3ODZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Tyler Clemmensen",
+      "credito_link": "https://unsplash.com/@tyler_clemmensen?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Lançamentos",
+      "titulo": "CNH para pessoa com deficiência: como funcionam os exames e as adaptações do veículo",
+      "resumo": "Dirigir sem a adaptação exigida na CNH é infração gravíssima; veja o que diz a lei",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/auto-servico/cnh-pessoa-com-deficiencia-exames-adaptacoes-veiculo/",
+      "data": "2026-12-14T10:00:15+00:00",
+      "imagem": "https://images.unsplash.com/photo-1532581140115-3e355d1ed1de?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTl8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk3MjUzNzg2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Kevin Bhagat",
+      "credito_link": "https://unsplash.com/@kevnbhagat?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Lançamentos",
+      "titulo": "Isenção de impostos na compra de carro por pessoa com deficiência: o que muda em 2027",
+      "resumo": "Isenção de IPI vale até 31 de dezembro de 2026; reforma tributária e MP criam alíquota zero de IBS, CBS e Imposto Seletivo com regras próprias",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/auto-servico/isencao-impostos-compra-carro-pessoa-com-deficiencia-o-que-muda-2027/",
+      "data": "2026-12-14T00:00:28+00:00",
+      "imagem": "https://images.unsplash.com/photo-1494905998402-395d579af36f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTh8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk3MjUzNzg2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Lance Asper",
+      "credito_link": "https://unsplash.com/@lance_asper?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Lançamentos",
       "titulo": "Do Corolla ao Dolphin: quatro carros híbridos e elétricos usados a partir de R$ 55.000",
       "resumo": "De pioneiro esquecido da Toyota a SUV plug-in de 317 cv, veja o que oferecem quatro modelos eletrificados com pelo menos três anos de mercado",
       "fonte": "Quatro Rodas",
@@ -23,19 +75,6 @@
       "imagem": "https://images.unsplash.com/photo-1494905998402-395d579af36f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTh8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk3MTAyNzQ4fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "credito": "Lance Asper",
       "credito_link": "https://unsplash.com/@lance_asper?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Lançamentos",
-      "titulo": "BMW iX sai de linha no mundo em 2026 para dar lugar ao novo iX5; veja o que muda",
-      "resumo": "No Brasil o carro saiu do mercado em maio de 2026, mas haverá um SUV mais moderno em seu lugar",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/carros-eletricos/bmw-ix-sai-de-linha-2026-substituto-ix5/",
-      "data": "2026-12-13T17:40:05+00:00",
-      "imagem": "https://images.unsplash.com/photo-1553440569-bcc63803a83d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjJ8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk3MTAyNzQ4fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Håkon Sataøen",
-      "credito_link": "https://unsplash.com/@haakon?utm_source=cx_car_noticias&utm_medium=referral",
       "fonte_foto": "Unsplash",
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     },
@@ -79,19 +118,6 @@
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     },
     {
-      "categoria": "Lançamentos",
-      "titulo": "Donos do novo Hyundai Creta reclamam de água nas lanternas traseiras; marca troca peça",
-      "resumo": "Proprietários do Creta relatam queima da lanterna traseira do Creta 2025, e Hyundai troca a peça em garantia reconhecendo a falha",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/auto-servico/novo-hyundai-creta-infiltracao-agua-lanterna-traseira/",
-      "data": "2026-12-13T12:10:27+00:00",
-      "imagem": "https://images.unsplash.com/photo-1571607388263-1044f9ea01dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjF8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk3MTAyNzQ4fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Felipe Simo",
-      "credito_link": "https://unsplash.com/@felipesimo?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
       "categoria": "Supercarros",
       "titulo": "Teste: GWM Haval H7 quer ser mais que o irmão do meio de H6 e H9; consegue?",
       "resumo": "SUV de 370 cv esgotou seu primeiro lote no Brasil, mas nem tudo que a GWM fez para chegar aos R$ 261 mil agradou",
@@ -105,19 +131,6 @@
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     },
     {
-      "categoria": "Lançamentos",
-      "titulo": "Tirar o etanol da gasolina em casa funciona? Entenda os riscos ao motor e a alternativa segura",
-      "resumo": "Vídeos na internet ensinam a retirar o biocombustível da mistura vendida nos postos, mas prática reduz a octanagem e pode comprometer o funcionamento do veículo",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/auto-servico/retirar-etanol-gasolina-casa-riscos-motor-alternativa/",
-      "data": "2026-12-13T12:00:23+00:00",
-      "imagem": "https://images.unsplash.com/photo-1592853625601-bb9d23da12fc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjN8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk3MTAyNzQ4fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Kahl Orr",
-      "credito_link": "https://unsplash.com/@kahlorr?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
       "categoria": "Supercarros",
       "titulo": "Nova Toyota Hilux deixa eletrificação para 2027 e não poderá ser chamada de híbrida leve",
       "resumo": "Marca afirma que configuração eletrificada com sistema de 48V não se enquadra como híbrido leve pelos padrões do Inmetro",
@@ -127,19 +140,6 @@
       "imagem": "https://images.unsplash.com/photo-1611740801331-d8b5d6962822?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjJ8fHN1cGVyY2FyfGVufDB8MHx8fDE3OTcxMDI3NDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "credito": "Media Studio Hong Kong",
       "credito_link": "https://unsplash.com/@mediastudiohk?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Lançamentos",
-      "titulo": "O que é possível dirigir com a categoria C da CNH e quais são as obrigações do motorista?",
-      "resumo": "A habilitação inclui veículos de carga acima de 3.500 kg, máquinas de obra e reboques com menos de 6.000 kg",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/auto-servico/o-que-dirigir-categoria-c-cnh-obrigacoes-motorista/",
-      "data": "2026-12-13T10:00:38+00:00",
-      "imagem": "https://images.unsplash.com/photo-1493238792000-8113da705763?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTN8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk3MTAyNzQ4fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Evgeny Tchebotarev",
-      "credito_link": "https://unsplash.com/@ev25?utm_source=cx_car_noticias&utm_medium=referral",
       "fonte_foto": "Unsplash",
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     },
