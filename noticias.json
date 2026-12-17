@@ -2,6 +2,32 @@
   "noticias": [
     {
       "categoria": "Lançamentos",
+      "titulo": "Rebaixar a categoria da CNH: quando vale a pena, como fazer e como evitar multa",
+      "resumo": "Quem tem habilitação C, D ou E e não dirige mais caminhão ou ônibus pode passar para uma categoria inferior",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/auto-servico/rebaixamento-cnh-categorias-c-d-e-regras-multa/",
+      "data": "2026-12-17T01:41:38+00:00",
+      "imagem": "https://images.unsplash.com/photo-1592853625601-bb9d23da12fc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjN8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk3Mzk2OTIxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Kahl Orr",
+      "credito_link": "https://unsplash.com/@kahlorr?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Lançamentos",
+      "titulo": "BAIC B30: como anda o SUV híbrido com cara de jipe que chega ao Brasil em 2027",
+      "resumo": "Primeiro modelo da linha B é híbrido plug-in que vai enfrentar o Jetour T1; conjunto é ágil, mas suspensão e pedais pedem acerto para o Brasil",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/testes/baic-b30-impressoes-dirigir-suv-hibrido-brasil/",
+      "data": "2026-12-16T23:39:16+00:00",
+      "imagem": "https://images.unsplash.com/photo-1762170904867-eda21916d7ec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8M3x8c3BvcnRzJTIwY2FyfGVufDB8MHx8fDE3OTczOTY5MjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "majed swan",
+      "credito_link": "https://unsplash.com/@majedswan?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Lançamentos",
       "titulo": "Conheça a ISA, nova agente digital do Detran-SP",
       "resumo": "Batizada de ISA, nova ferramenta permite acessar serviços de trânsito diretamente pelo celular, sem filas e com menos burocracia",
       "fonte": "Quatro Rodas",
@@ -127,32 +153,6 @@
       "imagem": "https://images.unsplash.com/photo-1708516893277-232fb2bfb198?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjZ8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk3Mzk2OTIxfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "credito": "Adrian Newell",
       "credito_link": "https://unsplash.com/@anewevisual?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Lançamentos",
-      "titulo": "Única Ferrari F80 do Brasil é flagrada e pode ter custado R$ 65 milhões",
-      "resumo": "Superesportivo híbrido de 1.200 cv tem carroceria em fibra de carbono azul, personalização Tailor Made com o número 44 e até pacote ADAS",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/noticias/ferrari-f80-65-milhoes-brasil-1200-cv/",
-      "data": "2026-12-16T15:10:44+00:00",
-      "imagem": "https://images.unsplash.com/photo-1762170904867-eda21916d7ec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8M3x8c3BvcnRzJTIwY2FyfGVufDB8MHx8fDE3OTczMzIxMzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "majed swan",
-      "credito_link": "https://unsplash.com/@majedswan?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Lançamentos",
-      "titulo": "Nissan Arizon e Primera chegam ao Brasil em 2027 com até 650 km de autonomia",
-      "resumo": "Modelos fazem parte da promessa de seis carros até o fim do ano fiscal de 2027",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/noticias/nissan-arizon-e-primera-chegam-ao-brasil-em-2027-com-ate-650-km-de-autonomia/",
-      "data": "2026-12-16T13:26:17+00:00",
-      "imagem": "https://images.unsplash.com/photo-1485291571150-772bcfc10da5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjB8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk3MzMyMTMyfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Samuele Errico Piccarini",
-      "credito_link": "https://unsplash.com/@samuele_piccarini?utm_source=cx_car_noticias&utm_medium=referral",
       "fonte_foto": "Unsplash",
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     }
