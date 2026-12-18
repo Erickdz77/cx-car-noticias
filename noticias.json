@@ -1,15 +1,41 @@
 {
   "noticias": [
     {
-      "categoria": "Supercarros",
-      "titulo": "Best of the Best: Hyundai i20 é eleito o melhor carro de entrada de 2026",
-      "resumo": "Hatch supera o Honda City por apenas 0,01 ponto na premiação do Motor1.com, na categoria de modelos de até R$ 120 mil",
-      "fonte": "Motor1 Brasil",
-      "link": "https://motor1.uol.com.br/news/819268/hyundai-i20-melhor-entrada-2026/",
-      "data": "2026-12-17T23:15:50+00:00",
-      "imagem": "https://images.unsplash.com/photo-1566008885218-90abf9200ddb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjB8fHN1cGVyY2FyfGVufDB8MHx8fDE3OTc1NTExMDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Lance Asper",
-      "credito_link": "https://unsplash.com/@lance_asper?utm_source=cx_car_noticias&utm_medium=referral",
+      "categoria": "Lançamentos",
+      "titulo": "Câmara aprova reforma do CTB que proíbe radares ocultos e muda regras de velocidade",
+      "resumo": "Texto impede vincular pagamento de operadoras ao volume de multas e exige estudos públicos, mas ainda precisa passar pelo Senado",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/noticias/camara-aprova-regras-radares-limites-velocidade-ctb/",
+      "data": "2026-12-18T01:00:02+00:00",
+      "imagem": "https://images.unsplash.com/photo-1555215695-3004980ad54e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8Mjl8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk3NTIzMDAzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Jon Koop",
+      "credito_link": "https://unsplash.com/@jon_koop?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Lançamentos",
+      "titulo": "BYD King passa o Toyota Corolla e pode encerrar liderança de 12 anos consecutivos",
+      "resumo": "Sedã híbrido plug-in da BYD supera o rival japonês nos dados parciais da Fenabrave e acirra guerra de preços no fim do ano",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/descontos-e-promocoes/byd-king-passa-o-toyota-corolla-e-pode-encerrar-lideranca-de-12-anos-consecutivos/",
+      "data": "2026-12-18T00:00:40+00:00",
+      "imagem": "https://images.unsplash.com/photo-1493238792000-8113da705763?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTN8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk3NTIzMDAzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Evgeny Tchebotarev",
+      "credito_link": "https://unsplash.com/@ev25?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Lançamentos",
+      "titulo": "Moto elétrica precisa de placa e paga IPVA? Veja regras de CNH e multas",
+      "resumo": "Veja como a legislação classifica esses veículos e quais são as exigências de registro, emplacamento, habilitação e tributação",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/auto-servico/moto-eletrica-precisa-placa-paga-ipva-regras/",
+      "data": "2026-12-18T00:00:27+00:00",
+      "imagem": "https://images.unsplash.com/photo-1579508542697-bb18e7d9aeaa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTV8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk3NTIzMDAzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Ildar Garifullin",
+      "credito_link": "https://unsplash.com/@garilens?utm_source=cx_car_noticias&utm_medium=referral",
       "fonte_foto": "Unsplash",
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     },
@@ -105,32 +131,6 @@
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     },
     {
-      "categoria": "Lançamentos",
-      "titulo": "Flórida para quem curte automobilismo",
-      "resumo": "Daytona, Sebring e Miami formam o circuito da velocidade no estado do sol – que os fãs percorrem acompanhando grandes eventos ao longo do primeiro semestre",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/especial/florida-para-quem-curte-automobilismo/",
-      "data": "2026-12-17T17:00:25+00:00",
-      "imagem": "https://images.unsplash.com/photo-1485291571150-772bcfc10da5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjB8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk3NTM4Njg4fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Samuele Errico Piccarini",
-      "credito_link": "https://unsplash.com/@samuele_piccarini?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Lançamentos",
-      "titulo": "BYD Dolphin GS aumenta de preço e fica mais caro que GWM Ora 5",
-      "resumo": "Versão de entrada do hatch elétrico passa a custar R$ 154.990, valor R$ 5.000 acima do cobrado pelo rival da GWM em nova configuração",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/carros-eletricos/byd-dolphin-gs-aumento-preco-dezembro-gwm-ora-5/",
-      "data": "2026-12-17T17:00:16+00:00",
-      "imagem": "https://images.unsplash.com/photo-1532581140115-3e355d1ed1de?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTl8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk3NTM4Njg4fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Kevin Bhagat",
-      "credito_link": "https://unsplash.com/@kevnbhagat?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
       "categoria": "Supercarros",
       "titulo": "Podendo mudar em 2027, VW Nivus sai por R$ 114.990 em promoção",
       "resumo": "Condição é válida até o dia 31 de dezmbro e SUV acaba saindo por menos do que seu irmão menor, o Tera",
@@ -144,15 +144,15 @@
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     },
     {
-      "categoria": "Lançamentos",
-      "titulo": "IPVA 2027: prazos começam em dezembro com descontos de até 26%; veja tabela completa",
-      "resumo": "Acompanhe a lista atualizada de vencimentos, alíquotas, regras de parcelamento e prazos para pagar menos no IPVA de 2027 em todo o país",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/auto-servico/ipva-2027-prazos-comecam-em-dezembro-com-descontos-de-ate-26-veja-tabela-completa/",
-      "data": "2026-12-17T15:14:21+00:00",
-      "imagem": "https://images.unsplash.com/photo-1562911791-c7a97b729ec5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTd8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk3NTIzMDAzfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Tim Meyer",
-      "credito_link": "https://unsplash.com/@timmeyer?utm_source=cx_car_noticias&utm_medium=referral",
+      "categoria": "Supercarros",
+      "titulo": "Renault e Geely criam sistema que faz elétrico virar híbrido",
+      "resumo": "Conjunto da Horse reúne motor a gasolina, dois elétricos e câmbio para adaptar carros que nasceram a bateria",
+      "fonte": "Motor1 Brasil",
+      "link": "https://motor1.uol.com.br/news/819215/powertrain-transforma-evs-em-hibridos/",
+      "data": "2026-12-17T16:00:00+00:00",
+      "imagem": "https://images.unsplash.com/photo-1583427053896-00378e61e661?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTB8fHN1cGVyY2FyfGVufDB8MHx8fDE3OTc1MjMwMDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Joshua Koblin",
+      "credito_link": "https://unsplash.com/@joshkoblin?utm_source=cx_car_noticias&utm_medium=referral",
       "fonte_foto": "Unsplash",
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     }
