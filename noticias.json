@@ -2,6 +2,45 @@
   "noticias": [
     {
       "categoria": "Lançamentos",
+      "titulo": "Quase R$ 1,4 milhão: LaFerrari, F80 e Bugatti Chiron terão os IPVA 2027 mais caros do Brasil",
+      "resumo": "LaFerrari emplacada em São Paulo ocupa o topo do ranking nacional, enquanto a nova F80 e o Bugatti Chiron Sport pagam menos imposto em Santa Catarina",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/noticias/ipva-2027-ferrari-laferrari-f80-bugatti-chiron-mais-caros-brasil/",
+      "data": "2026-12-18T19:13:25+00:00",
+      "imagem": "https://images.unsplash.com/photo-1579508542697-bb18e7d9aeaa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTV8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk3NTg4OTM0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Ildar Garifullin",
+      "credito_link": "https://unsplash.com/@garilens?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Lançamentos",
+      "titulo": "Defender acessível: BAIC lança Xingtan 5X com autonomia de 625 km por R$ 107.000 na China",
+      "resumo": "Com porte equivalente ao do Land Rover Defender 110, SUV de cinco lugares aposta no uso familiar e custa pelo menos de um quinto do modelo britânico",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/noticias/baic-xingtan-5x-suv-chines-visual-land-rover-defender-suv/",
+      "data": "2026-12-18T17:49:24+00:00",
+      "imagem": "https://images.unsplash.com/photo-1592853625511-ad0edcc69c07?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjR8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk3NTg4OTM0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Kahl Orr",
+      "credito_link": "https://unsplash.com/@kahlorr?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Supercarros",
+      "titulo": "Congresso dos EUA aprova bloqueio a carros chineses por 15 anos",
+      "resumo": "Projeto segue para Trump e pode atingir até carros feitos nos EUA que usem tecnologia chinesa de conectividade, como Volvo, Ford e GM",
+      "fonte": "Motor1 Brasil",
+      "link": "https://motor1.uol.com.br/news/819411/eua-banem-carros-chineses-15anos/",
+      "data": "2026-12-18T17:00:00+00:00",
+      "imagem": "https://images.unsplash.com/photo-1530906358829-e84b2769270f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8Mjh8fHN1cGVyY2FyfGVufDB8MHx8fDE3OTc2MjY1MTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Karol",
+      "credito_link": "https://unsplash.com/@kkkkkkkkkkkk_?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Lançamentos",
       "titulo": "GM compra fábrica da PACE no Ceará e soma R$ 1,4 bilhão a plano de investimentos no Brasil",
       "resumo": "Acordo transforma operação multimarcas de Horizonte em subsidiária integral da montadora e eleva o aporte total no país para R$ 11,9 bilhões até 2028",
       "fonte": "Quatro Rodas",
@@ -105,19 +144,6 @@
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     },
     {
-      "categoria": "Lançamentos",
-      "titulo": "Renault Boreal Evolution sai a preço de Duster em promoção",
-      "resumo": "Versão de entrada do SUV médio recebe desconto de R$ 33.000 em oferta, que exige entrega de seminovo e escolha de pintura preta",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/descontos-e-promocoes/renault-boreal-evolution-desconto-33000-condicoes-troca/",
-      "data": "2026-12-18T11:30:38+00:00",
-      "imagem": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTF8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk3NjExMTI5fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Stefan Rodriguez",
-      "credito_link": "https://unsplash.com/@stefantakespictures?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
       "categoria": "Supercarros",
       "titulo": "BYD diz ter vencido disputa contra Denso para fornecer peças à Toyota",
       "resumo": "Fornecedora histórica da japonesa também concorreu, mas não conseguiu bater custos da chinesa",
@@ -127,32 +153,6 @@
       "imagem": "https://images.unsplash.com/photo-1570280406792-bf58b7c59247?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8Mjl8fHN1cGVyY2FyfGVufDB8MHx8fDE3OTc2MTExMjl8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "credito": "Toni Zaat",
       "credito_link": "https://unsplash.com/@tonizaat?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Lançamentos",
-      "titulo": "Distância do carro da frente: o que o CTB exige e como calcular o espaço seguro",
-      "resumo": "Não guardar distância é infração grave e vale também para a lateral e a borda da pista",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/auto-servico/distancia-carro-frente-ctb-multa-espaco-seguro/",
-      "data": "2026-12-18T10:00:11+00:00",
-      "imagem": "https://images.unsplash.com/photo-1592853625601-bb9d23da12fc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjN8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk3NTg4OTM0fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Kahl Orr",
-      "credito_link": "https://unsplash.com/@kahlorr?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Supercarros",
-      "titulo": "Como a Toyota superou rivais e fez fábrica na Argentina dar lucro",
-      "resumo": "Enquanto a indústria do país encolhe, Zárate mira 183 mil veículos em 2026 e prepara espaço exclusivo para Tacoma híbrida",
-      "fonte": "Motor1 Brasil",
-      "link": "https://motor1.uol.com.br/news/819126/fabrica-toyota-supera-crise-argentina/",
-      "data": "2026-12-18T10:00:00+00:00",
-      "imagem": "https://images.unsplash.com/photo-1583427053896-00378e61e661?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTB8fHN1cGVyY2FyfGVufDB8MHx8fDE3OTc2MTExMjl8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Joshua Koblin",
-      "credito_link": "https://unsplash.com/@joshkoblin?utm_source=cx_car_noticias&utm_medium=referral",
       "fonte_foto": "Unsplash",
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     }
