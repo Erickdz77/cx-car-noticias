@@ -2,6 +2,19 @@
   "noticias": [
     {
       "categoria": "Lançamentos",
+      "titulo": "IPVA 2027 em São Paulo: veja como consultar o valor do seu carro antes da cobrança",
+      "resumo": "Base de cálculo já está disponível no site da Sefaz-SP para 17,1 milhões de veículos tributáveis",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/auto-servico/ipva-2027-sp-como-consultar-valor-venal/",
+      "data": "2026-12-19T00:06:15+00:00",
+      "imagem": "https://images.unsplash.com/photo-1571607388263-1044f9ea01dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjF8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk3NjU4NDAwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Felipe Simo",
+      "credito_link": "https://unsplash.com/@felipesimo?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Lançamentos",
       "titulo": "Pisca-alerta em movimento: veja quando o uso é infração",
       "resumo": "O pisca-alerta serve para indicar veículo imobilizado ou em emergência; saiba o que diz a lei e quando ele é obrigatório.",
       "fonte": "Quatro Rodas",
@@ -10,6 +23,19 @@
       "imagem": "https://images.unsplash.com/photo-1592853625511-ad0edcc69c07?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjR8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk3NjM4NjAxfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "credito": "Kahl Orr",
       "credito_link": "https://unsplash.com/@kahlorr?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Supercarros",
+      "titulo": "MG confirma que fica na fábrica que a GM vai comprar no Ceará",
+      "resumo": "Marca diz que seguirá montando o MG4 Urban e o MGS5 na antiga fábrica da Troller, cuja venda ainda depende do Cade",
+      "fonte": "Motor1 Brasil",
+      "link": "https://motor1.uol.com.br/news/819452/mg-continua-producao-pace-gm/",
+      "data": "2026-12-18T21:31:02+00:00",
+      "imagem": "https://images.unsplash.com/photo-1519440862171-af26cf8c2a85?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjV8fHN1cGVyY2FyfGVufDB8MHx8fDE3OTc2NTg0MDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Yuriy Bogdanov",
+      "credito_link": "https://unsplash.com/@profepix?utm_source=cx_car_noticias&utm_medium=referral",
       "fonte_foto": "Unsplash",
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     },
@@ -127,32 +153,6 @@
       "imagem": "https://images.unsplash.com/photo-1502161254066-6c74afbf07aa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTZ8fHN1cGVyY2FyfGVufDB8MHx8fDE3OTc2MTExMjl8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "credito": "Blake Meyer",
       "credito_link": "https://unsplash.com/@artisan_100?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Lançamentos",
-      "titulo": "Denza Z Racing tira recorde do Porsche Taycan Turbo GT em Nürburgring",
-      "resumo": "Hipercarro chinês elétrico foi quase 5 segundos mais rápido que o alemão nos 20 km de Nürburgring",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/carros-eletricos/denza-z-racing-tira-recorde-do-porsche-taycan-turbo-gt-em-nurburgring/",
-      "data": "2026-12-18T13:00:32+00:00",
-      "imagem": "https://images.unsplash.com/photo-1485291571150-772bcfc10da5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjB8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk3NjExMTI5fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Samuele Errico Piccarini",
-      "credito_link": "https://unsplash.com/@samuele_piccarini?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Supercarros",
-      "titulo": "BYD diz ter vencido disputa contra Denso para fornecer peças à Toyota",
-      "resumo": "Fornecedora histórica da japonesa também concorreu, mas não conseguiu bater custos da chinesa",
-      "fonte": "Motor1 Brasil",
-      "link": "https://motor1.uol.com.br/news/819229/byd-maximo-fornecedor-componentes-toyota/",
-      "data": "2026-12-18T11:00:00+00:00",
-      "imagem": "https://images.unsplash.com/photo-1570280406792-bf58b7c59247?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8Mjl8fHN1cGVyY2FyfGVufDB8MHx8fDE3OTc2MTExMjl8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Toni Zaat",
-      "credito_link": "https://unsplash.com/@tonizaat?utm_source=cx_car_noticias&utm_medium=referral",
       "fonte_foto": "Unsplash",
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     }
