@@ -2,6 +2,97 @@
   "noticias": [
     {
       "categoria": "Lançamentos",
+      "titulo": "Como o ar-condicionado do carro gela a cabine tão rápido sem ‘produzir’ frio",
+      "resumo": "Do compressor ao evaporador, veja o papel de cada peça no resfriamento da cabine e por que os novos gases exigem manutenção específica",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/auto-servico/como-ar-condicionado-carro-gela-cabine-rapido-ciclo-gas/",
+      "data": "2026-12-19T22:00:08+00:00",
+      "imagem": "https://images.unsplash.com/photo-1752560925914-269c6f90f0a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjV8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk3Njc5NDA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Luke Miller",
+      "credito_link": "https://unsplash.com/@bylukemiller?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Supercarros",
+      "titulo": "Best of the Best 2026: conheça as melhores motos do ano eleitas pelo Motor1.com",
+      "resumo": "CFMoto Ibex 450 conquista o título de Moto do Ano; Honda vence duas categorias e Royal Enfield, Yamaha e BMW completam a lista de premiadas",
+      "fonte": "Motor1 Brasil",
+      "link": "https://motor1.uol.com.br/news/819472/melhores-motos-2026/",
+      "data": "2026-12-19T21:00:17+00:00",
+      "imagem": "https://images.unsplash.com/photo-1766353134008-bb3b8b99ddd2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8M3x8c3VwZXJjYXJ8ZW58MHwwfHx8MTc5NzY3OTQwN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Paul Lichtblau",
+      "credito_link": "https://unsplash.com/@laup?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Supercarros",
+      "titulo": "Best of the Best Motos: CFMoto Ibex 450 é eleita a Moto do Ano 2026 pelo Motor1.com",
+      "resumo": "Motocicleta da fabricante chinesa recebe 83,33% dos votos do júri especializado, supera Honda CB 1000 Hornet e conquista dois títulos na premiação",
+      "fonte": "Motor1 Brasil",
+      "link": "https://motor1.uol.com.br/news/819471/cfmoto-ibex-450-moto-ano/",
+      "data": "2026-12-19T20:33:43+00:00",
+      "imagem": "https://images.unsplash.com/photo-1530675706010-bc677ce30ab6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTJ8fHN1cGVyY2FyfGVufDB8MHx8fDE3OTc2Nzk0MDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Jonathan Gallegos",
+      "credito_link": "https://unsplash.com/@jonathangallegos?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Supercarros",
+      "titulo": "Best of the Best Motos: Honda CB 1000 Hornet é eleita a melhor naked de 2026",
+      "resumo": "Modelo da Honda supera Ducati Diavel V4, Royal Enfield Bear 650 e Triumph Trident 800 e registra a maior nota entre todas as categorias de motocicletas",
+      "fonte": "Motor1 Brasil",
+      "link": "https://motor1.uol.com.br/news/819470/honda-cb1000-hornet-melhor-2026/",
+      "data": "2026-12-19T20:32:55+00:00",
+      "imagem": "https://images.unsplash.com/photo-1583427053896-00378e61e661?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTB8fHN1cGVyY2FyfGVufDB8MHx8fDE3OTc2Nzk0MDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Joshua Koblin",
+      "credito_link": "https://unsplash.com/@joshkoblin?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Supercarros",
+      "titulo": "Best of the Best Motos: BMW R 12 G/S é eleita a melhor big trail de 2026",
+      "resumo": "Motocicleta que resgata as origens da família GS supera CFMoto Ibex 700, Voge DS900X e Suzuki V-Strom 1050 YT na premiação do Motor1.com",
+      "fonte": "Motor1 Brasil",
+      "link": "https://motor1.uol.com.br/news/819469/bmw-r-12-gs-premio/",
+      "data": "2026-12-19T20:32:31+00:00",
+      "imagem": "https://images.unsplash.com/photo-1618863099278-75222d755814?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTh8fHN1cGVyY2FyfGVufDB8MHx8fDE3OTc2Nzk0MDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Aaron Huber",
+      "credito_link": "https://unsplash.com/@aahubs?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Supercarros",
+      "titulo": "Best of the Best Motos: Yamaha ZR Hybrid é eleita a melhor scooter de 2026",
+      "resumo": "Modelo da Yamaha supera Dafra SYM ADXTG 300, Zontes 368G, Haojue Burgman 125 e Vammo na premiação do Motor1.com",
+      "fonte": "Motor1 Brasil",
+      "link": "https://motor1.uol.com.br/news/819468/yamaha-zr-hybrid-scooter-2026/",
+      "data": "2026-12-19T20:32:04+00:00",
+      "imagem": "https://images.unsplash.com/photo-1579508542697-bb18e7d9aeaa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTF8fHN1cGVyY2FyfGVufDB8MHx8fDE3OTc2Nzk0MDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Ildar Garifullin",
+      "credito_link": "https://unsplash.com/@garilens?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Supercarros",
+      "titulo": "Best of the Best Motos: CFMoto Ibex 450 é eleita a melhor moto de 400 a 500 cm³ de 2026",
+      "resumo": "Moto de perfil aventureiro supera Moto Morini AlltrHike 450, Triumph Thruxton 400 e Shineray SBM 400SS na premiação do Motor1.com",
+      "fonte": "Motor1 Brasil",
+      "link": "https://motor1.uol.com.br/news/819467/cfmoto-ibex-450-premio-2026/",
+      "data": "2026-12-19T20:31:34+00:00",
+      "imagem": "https://images.unsplash.com/photo-1553440569-bcc63803a83d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8OXx8c3VwZXJjYXJ8ZW58MHwwfHx8MTc5NzY3OTQwN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Håkon Sataøen",
+      "credito_link": "https://unsplash.com/@haakon?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Lançamentos",
       "titulo": "Horse cria solução para transformar carros elétricos em híbridos com motor 2.0 turbo",
       "resumo": "Novo motor da Horse permite converter plataformas de carros 100% elétricos em híbridos sem alterar a estrutura",
       "fonte": "Quatro Rodas",
@@ -10,19 +101,6 @@
       "imagem": "https://images.unsplash.com/photo-1555215695-3004980ad54e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8Mjl8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk3NzA5MTE5fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "credito": "Jon Koop",
       "credito_link": "https://unsplash.com/@jon_koop?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Supercarros",
-      "titulo": "Depois da direção, é a vez dos freios abandonarem os sistemas hidráulicos",
-      "resumo": "Sedã Aion Ray 7 é o primeiro modelo de preço acessível com frenagem eletromecânica (EMB)",
-      "fonte": "Motor1 Brasil",
-      "link": "https://motor1.uol.com.br/news/819461/novos-freios-sem-sistemas-hibraulicos/",
-      "data": "2026-12-19T16:00:00+00:00",
-      "imagem": "https://images.unsplash.com/photo-1553440569-bcc63803a83d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8OXx8c3VwZXJjYXJ8ZW58MHwwfHx8MTc5NzcwOTEyMHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Håkon Sataøen",
-      "credito_link": "https://unsplash.com/@haakon?utm_source=cx_car_noticias&utm_medium=referral",
       "fonte_foto": "Unsplash",
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     },
@@ -40,32 +118,6 @@
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     },
     {
-      "categoria": "Supercarros",
-      "titulo": "Novo Mitsubishi Pajero estreia no Japão com 7 mil pedidos, sendo 70% pela versão de topo",
-      "resumo": "Super Exceed, opção mais cara da nova geração do SUV, é a preferida dos primeiros compradores",
-      "fonte": "Motor1 Brasil",
-      "link": "https://motor1.uol.com.br/news/819450/mitsubishi-pajero-vendas-topo-linha/",
-      "data": "2026-12-19T15:00:00+00:00",
-      "imagem": "https://images.unsplash.com/photo-1766353134008-bb3b8b99ddd2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8M3x8c3VwZXJjYXJ8ZW58MHwwfHx8MTc5NzcwOTEyMHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Paul Lichtblau",
-      "credito_link": "https://unsplash.com/@laup?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Supercarros",
-      "titulo": "Semana Motor1.com: Geely EX5 EM-i é o vencedor do Best of the Best 2026",
-      "resumo": "Semana ainda teve EX2 nacional, novo Toyota SW4, GM comprando a PACE, resultados da Jetour e mais",
-      "fonte": "Motor1 Brasil",
-      "link": "https://motor1.uol.com.br/features/819444/semana-motor1-geely-ex5-ex2/",
-      "data": "2026-12-19T14:00:00+00:00",
-      "imagem": "https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8OHx8c3VwZXJjYXJ8ZW58MHwwfHx8MTc5NzY1ODQwMHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Goh Rhy Yan",
-      "credito_link": "https://unsplash.com/@gohrhyyan?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
       "categoria": "Lançamentos",
       "titulo": "Por que a Ferrari F80 de R$ 50 milhões não tem o IPVA mais caro do Brasil em 2027",
       "resumo": "Emplacada em Santa Catarina, a sucessora da LaFerrari escapa do topo do ranking; quem lidera a cobrança é uma LaFerrari 2015 registrada em São Paulo",
@@ -75,32 +127,6 @@
       "imagem": "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8NXx8c3BvcnRzJTIwY2FyfGVufDB8MHx8fDE3OTc2NTg0MDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "credito": "Peter Broomfield",
       "credito_link": "https://unsplash.com/@peterbroomfield?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Supercarros",
-      "titulo": "Calmon: elétricos chineses vão dominar o mundo ou não é bem assim?",
-      "resumo": "Coluna repercute as declarações polêmicas de Herbert Diess, ex-chefe do Grupo VW, e traz as primeiras impressões do novo Fiat Argo X",
-      "fonte": "Motor1 Brasil",
-      "link": "https://motor1.uol.com.br/features/819446/coluna-calmon-herbert-diess-argo-x/",
-      "data": "2026-12-19T13:00:00+00:00",
-      "imagem": "https://images.unsplash.com/photo-1592198084033-aade902d1aae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MzB8fHN1cGVyY2FyfGVufDB8MHx8fDE3OTc2NTg0MDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Brandon Atchison",
-      "credito_link": "https://unsplash.com/@b_atchison98?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Supercarros",
-      "titulo": "Em situação bem diferente do Brasil, Jeep vai parar produção do Compass na Itália até fevereiro",
-      "resumo": "Fornecedores não conseguem manter as entregas de peças em Melfi, onde também são feitos dois DS e o novo Lancia Gamma",
-      "fonte": "Motor1 Brasil",
-      "link": "https://motor1.uol.com.br/news/819392/jeep-vai-parar-fabrica-compass/",
-      "data": "2026-12-19T12:00:00+00:00",
-      "imagem": "https://images.unsplash.com/photo-1553440569-bcc63803a83d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8OXx8c3VwZXJjYXJ8ZW58MHwwfHx8MTc5NzY1ODQwMHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Håkon Sataøen",
-      "credito_link": "https://unsplash.com/@haakon?utm_source=cx_car_noticias&utm_medium=referral",
       "fonte_foto": "Unsplash",
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     },
@@ -118,19 +144,6 @@
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     },
     {
-      "categoria": "Supercarros",
-      "titulo": "Tem, mas acabou? Honda ZR-V não vende e pode estar se despedindo do Brasil",
-      "resumo": "SUV médio importado do México emplacou apenas uma unidade em cinco meses",
-      "fonte": "Motor1 Brasil",
-      "link": "https://motor1.uol.com.br/news/819448/honda-zr-v-fim-de-linha-brasil/",
-      "data": "2026-12-19T11:00:00+00:00",
-      "imagem": "https://images.unsplash.com/photo-1508974239320-0a029497e820?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8NXx8c3VwZXJjYXJ8ZW58MHwwfHx8MTc5NzYxMTEyOXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Yuvraj Singh",
-      "credito_link": "https://unsplash.com/@yxvi?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
       "categoria": "Lançamentos",
       "titulo": "Validade da CNH por idade: quando o prazo é de 10, 5 ou 3 anos?",
       "resumo": "O prazo de validade da carteira depende da idade do motorista no exame médico; veja como funciona cada faixa e o que pode reduzir esse prazo",
@@ -140,19 +153,6 @@
       "imagem": "https://images.unsplash.com/photo-1555215695-3004980ad54e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8Mjl8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk3Njc5NDA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "credito": "Jon Koop",
       "credito_link": "https://unsplash.com/@jon_koop?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Lançamentos",
-      "titulo": "IPVA 2027 em São Paulo: veja como consultar o valor do seu carro antes da cobrança",
-      "resumo": "Base de cálculo já está disponível no site da Sefaz-SP para 17,1 milhões de veículos tributáveis",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/auto-servico/ipva-2027-sp-como-consultar-valor-venal/",
-      "data": "2026-12-19T00:06:15+00:00",
-      "imagem": "https://images.unsplash.com/photo-1571607388263-1044f9ea01dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjF8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk3NjU4NDAwfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Felipe Simo",
-      "credito_link": "https://unsplash.com/@felipesimo?utm_source=cx_car_noticias&utm_medium=referral",
       "fonte_foto": "Unsplash",
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     }
