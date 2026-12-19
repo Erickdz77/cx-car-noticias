@@ -1,6 +1,32 @@
 {
   "noticias": [
     {
+      "categoria": "Supercarros",
+      "titulo": "Tem, mas acabou? Honda ZR-V não vende e pode estar se despedindo do Brasil",
+      "resumo": "SUV médio importado do México emplacou apenas uma unidade em cinco meses",
+      "fonte": "Motor1 Brasil",
+      "link": "https://motor1.uol.com.br/news/819448/honda-zr-v-fim-de-linha-brasil/",
+      "data": "2026-12-19T11:00:00+00:00",
+      "imagem": "https://images.unsplash.com/photo-1508974239320-0a029497e820?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8NXx8c3VwZXJjYXJ8ZW58MHwwfHx8MTc5NzYxMTEyOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Yuvraj Singh",
+      "credito_link": "https://unsplash.com/@yxvi?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Lançamentos",
+      "titulo": "Validade da CNH por idade: quando o prazo é de 10, 5 ou 3 anos?",
+      "resumo": "O prazo de validade da carteira depende da idade do motorista no exame médico; veja como funciona cada faixa e o que pode reduzir esse prazo",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/auto-servico/validade-cnh-idade-renovacao-prorrogacao-2026/",
+      "data": "2026-12-19T10:00:33+00:00",
+      "imagem": "https://images.unsplash.com/photo-1555215695-3004980ad54e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8Mjl8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk3Njc5NDA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Jon Koop",
+      "credito_link": "https://unsplash.com/@jon_koop?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
       "categoria": "Lançamentos",
       "titulo": "IPVA 2027 em São Paulo: veja como consultar o valor do seu carro antes da cobrança",
       "resumo": "Base de cálculo já está disponível no site da Sefaz-SP para 17,1 milhões de veículos tributáveis",
@@ -105,19 +131,6 @@
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     },
     {
-      "categoria": "Lançamentos",
-      "titulo": "Por que o governo prorrogou a desoneração da gasolina e etanol até 31 de dezembro",
-      "resumo": "Medida mantém alívio de R$ 0,89 por litro na gasolina A e de R$ 0,19 no etanol, mas repasse aos motoristas depende dos postos",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/noticias/governo-prorroga-isencao-impostos-gasolina-etanol-2026/",
-      "data": "2026-12-18T15:00:38+00:00",
-      "imagem": "https://images.unsplash.com/photo-1542362567-b07e54358753?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8Mnx8c3BvcnRzJTIwY2FyfGVufDB8MHx8fDE3OTc2MTExMjl8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Olav Tvedt",
-      "credito_link": "https://unsplash.com/@olav_tvedt?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
       "categoria": "Supercarros",
       "titulo": "IPVA 2027 SP: veja como consultar o valor do imposto do seu carro",
       "resumo": "Sefaz-SP libera o Sivei para busca do valor venal, define desconto de 3% e mantém parcelamento em até cinco vezes",
@@ -140,19 +153,6 @@
       "imagem": "https://images.unsplash.com/photo-1584345604476-8ec5e12e42dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjR8fHN1cGVyY2FyfGVufDB8MHx8fDE3OTc2MTExMjl8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "credito": "Meritt Thomas",
       "credito_link": "https://unsplash.com/@merittthomas?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Supercarros",
-      "titulo": "Kawasaki KLE500 S 2027 vem ao Brasil por R$ 39.990 e já tem data para chegar",
-      "resumo": "Aventureira média da japonesa já chegará para disputar com Royal Enfield Himalayan 450, CFMoto Ibex 450 e Honda NX 500",
-      "fonte": "Motor1 Brasil",
-      "link": "https://motor1.uol.com.br/news/819387/kawasaki-kle500-brasil-data-preco/",
-      "data": "2026-12-18T13:28:49+00:00",
-      "imagem": "https://images.unsplash.com/photo-1502161254066-6c74afbf07aa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTZ8fHN1cGVyY2FyfGVufDB8MHx8fDE3OTc2MTExMjl8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Blake Meyer",
-      "credito_link": "https://unsplash.com/@artisan_100?utm_source=cx_car_noticias&utm_medium=referral",
       "fonte_foto": "Unsplash",
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     }
