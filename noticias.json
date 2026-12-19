@@ -2,6 +2,19 @@
   "noticias": [
     {
       "categoria": "Lançamentos",
+      "titulo": "Pisca-alerta em movimento: veja quando o uso é infração",
+      "resumo": "O pisca-alerta serve para indicar veículo imobilizado ou em emergência; saiba o que diz a lei e quando ele é obrigatório.",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/auto-servico/pisca-alerta-chuva-neblina-multa-regras-ctb/",
+      "data": "2026-12-19T00:00:07+00:00",
+      "imagem": "https://images.unsplash.com/photo-1592853625511-ad0edcc69c07?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjR8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk3NjM4NjAxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Kahl Orr",
+      "credito_link": "https://unsplash.com/@kahlorr?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Lançamentos",
       "titulo": "Quase R$ 1,4 milhão: LaFerrari, F80 e Bugatti Chiron terão os IPVA 2027 mais caros do Brasil",
       "resumo": "LaFerrari emplacada em São Paulo ocupa o topo do ranking nacional, enquanto a nova F80 e o Bugatti Chiron Sport pagam menos imposto em Santa Catarina",
       "fonte": "Quatro Rodas",
@@ -127,19 +140,6 @@
       "imagem": "https://images.unsplash.com/photo-1485291571150-772bcfc10da5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjB8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk3NjExMTI5fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "credito": "Samuele Errico Piccarini",
       "credito_link": "https://unsplash.com/@samuele_piccarini?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Lançamentos",
-      "titulo": "IPVA 2027: veja os valores, descontos e datas de pagamento em Minas Gerais",
-      "resumo": "Vencimentos têm início em 15 de fevereiro, mas bancos podem receber o tributo no começo do ano; taxa de licenciamento custa R$ 36,09 e vence em 31 de março",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/noticias/ipva-2027-veja-os-valores-descontos-e-datas-de-pagamento-em-minas-gerais/",
-      "data": "2026-12-18T12:54:19+00:00",
-      "imagem": "https://images.unsplash.com/photo-1493238792000-8113da705763?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTN8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk3NjExMTI5fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Evgeny Tchebotarev",
-      "credito_link": "https://unsplash.com/@ev25?utm_source=cx_car_noticias&utm_medium=referral",
       "fonte_foto": "Unsplash",
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     },
