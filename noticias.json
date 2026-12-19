@@ -2,6 +2,32 @@
   "noticias": [
     {
       "categoria": "Lançamentos",
+      "titulo": "Horse cria solução para transformar carros elétricos em híbridos com motor 2.0 turbo",
+      "resumo": "Novo motor da Horse permite converter plataformas de carros 100% elétricos em híbridos sem alterar a estrutura",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/noticias/horse-f20-transforma-plataformas-eletricas-hibridas/",
+      "data": "2026-12-19T18:00:39+00:00",
+      "imagem": "https://images.unsplash.com/photo-1555215695-3004980ad54e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8Mjl8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk3NzA5MTE5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Jon Koop",
+      "credito_link": "https://unsplash.com/@jon_koop?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Supercarros",
+      "titulo": "Depois da direção, é a vez dos freios abandonarem os sistemas hidráulicos",
+      "resumo": "Sedã Aion Ray 7 é o primeiro modelo de preço acessível com frenagem eletromecânica (EMB)",
+      "fonte": "Motor1 Brasil",
+      "link": "https://motor1.uol.com.br/news/819461/novos-freios-sem-sistemas-hibraulicos/",
+      "data": "2026-12-19T16:00:00+00:00",
+      "imagem": "https://images.unsplash.com/photo-1553440569-bcc63803a83d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8OXx8c3VwZXJjYXJ8ZW58MHwwfHx8MTc5NzcwOTEyMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Håkon Sataøen",
+      "credito_link": "https://unsplash.com/@haakon?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Lançamentos",
       "titulo": "Minivan de luxo de quase R$ 900.000 feita pela JAC troca pedal de freio de plástico por metal após quebras",
       "resumo": "Sem comunicado oficial da montadora, atualização surgiu em vídeo na rede social Weibo dois meses depois de suporte plástico quebrar em testes de emergência",
       "fonte": "Quatro Rodas",
@@ -10,6 +36,19 @@
       "imagem": "https://images.unsplash.com/photo-1519440862171-af26cf8c2a85?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MzB8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk3NjU4NDAwfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "credito": "Yuriy Bogdanov",
       "credito_link": "https://unsplash.com/@profepix?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Supercarros",
+      "titulo": "Novo Mitsubishi Pajero estreia no Japão com 7 mil pedidos, sendo 70% pela versão de topo",
+      "resumo": "Super Exceed, opção mais cara da nova geração do SUV, é a preferida dos primeiros compradores",
+      "fonte": "Motor1 Brasil",
+      "link": "https://motor1.uol.com.br/news/819450/mitsubishi-pajero-vendas-topo-linha/",
+      "data": "2026-12-19T15:00:00+00:00",
+      "imagem": "https://images.unsplash.com/photo-1766353134008-bb3b8b99ddd2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8M3x8c3VwZXJjYXJ8ZW58MHwwfHx8MTc5NzcwOTEyMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Paul Lichtblau",
+      "credito_link": "https://unsplash.com/@laup?utm_source=cx_car_noticias&utm_medium=referral",
       "fonte_foto": "Unsplash",
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     },
@@ -114,45 +153,6 @@
       "imagem": "https://images.unsplash.com/photo-1571607388263-1044f9ea01dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjF8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk3NjU4NDAwfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "credito": "Felipe Simo",
       "credito_link": "https://unsplash.com/@felipesimo?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Lançamentos",
-      "titulo": "Pisca-alerta em movimento: veja quando o uso é infração",
-      "resumo": "O pisca-alerta serve para indicar veículo imobilizado ou em emergência; saiba o que diz a lei e quando ele é obrigatório.",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/auto-servico/pisca-alerta-chuva-neblina-multa-regras-ctb/",
-      "data": "2026-12-19T00:00:07+00:00",
-      "imagem": "https://images.unsplash.com/photo-1592853625511-ad0edcc69c07?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjR8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk3NjM4NjAxfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Kahl Orr",
-      "credito_link": "https://unsplash.com/@kahlorr?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Supercarros",
-      "titulo": "MG confirma que fica na fábrica que a GM vai comprar no Ceará",
-      "resumo": "Marca diz que seguirá montando o MG4 Urban e o MGS5 na antiga fábrica da Troller, cuja venda ainda depende do Cade",
-      "fonte": "Motor1 Brasil",
-      "link": "https://motor1.uol.com.br/news/819452/mg-continua-producao-pace-gm/",
-      "data": "2026-12-18T21:31:02+00:00",
-      "imagem": "https://images.unsplash.com/photo-1519440862171-af26cf8c2a85?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjV8fHN1cGVyY2FyfGVufDB8MHx8fDE3OTc2NTg0MDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Yuriy Bogdanov",
-      "credito_link": "https://unsplash.com/@profepix?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Supercarros",
-      "titulo": "Congresso dos EUA aprova bloqueio a carros chineses por 15 anos",
-      "resumo": "Projeto segue para Trump e pode atingir até carros feitos nos EUA que usem tecnologia chinesa de conectividade, como Volvo, Ford e GM",
-      "fonte": "Motor1 Brasil",
-      "link": "https://motor1.uol.com.br/news/819411/eua-banem-carros-chineses-15anos/",
-      "data": "2026-12-18T17:00:00+00:00",
-      "imagem": "https://images.unsplash.com/photo-1530906358829-e84b2769270f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8Mjh8fHN1cGVyY2FyfGVufDB8MHx8fDE3OTc2MjY1MTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Karol",
-      "credito_link": "https://unsplash.com/@kkkkkkkkkkkk_?utm_source=cx_car_noticias&utm_medium=referral",
       "fonte_foto": "Unsplash",
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     }
