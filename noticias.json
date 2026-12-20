@@ -2,6 +2,32 @@
   "noticias": [
     {
       "categoria": "Lançamentos",
+      "titulo": "Usar antena Starlink no carro dá multa? Veja o que diz a PRF e como instalar",
+      "resumo": "Equipamento de internet via satélite é permitido em automóveis, mas fixação errada gera infração grave ou gravíssima e retenção do veículo",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/auto-servico/starlink-carro-multa-prf-regras-instalacao/",
+      "data": "2026-12-20T01:17:20+00:00",
+      "imagem": "https://images.unsplash.com/photo-1583427053896-00378e61e661?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTR8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk3NzIwMTkxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Joshua Koblin",
+      "credito_link": "https://unsplash.com/@joshkoblin?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Lançamentos",
+      "titulo": "Como tirar CNH para moto? Confira o que mudou nas regras de habilitação",
+      "resumo": "Veja o que a categoria A cobre, a diferença para a ACC e as etapas para obtê-la",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/auto-servico/cnh-moto-o-que-mudou-regras-habilitacao/",
+      "data": "2026-12-20T00:00:37+00:00",
+      "imagem": "https://images.unsplash.com/photo-1762170904867-eda21916d7ec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8M3x8c3BvcnRzJTIwY2FyfGVufDB8MHx8fDE3OTc3MjAxOTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "majed swan",
+      "credito_link": "https://unsplash.com/@majedswan?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Lançamentos",
       "titulo": "Como o ar-condicionado do carro gela a cabine tão rápido sem ‘produzir’ frio",
       "resumo": "Do compressor ao evaporador, veja o papel de cada peça no resfriamento da cabine e por que os novos gases exigem manutenção específica",
       "fonte": "Quatro Rodas",
@@ -127,32 +153,6 @@
       "imagem": "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8NXx8c3BvcnRzJTIwY2FyfGVufDB8MHx8fDE3OTc2NTg0MDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "credito": "Peter Broomfield",
       "credito_link": "https://unsplash.com/@peterbroomfield?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Lançamentos",
-      "titulo": "Como chineses clonam e vendem carrocerias novas de Kombi, Mustang, 911 e Corolla",
-      "resumo": "Fábricas de Jiangsu usam escaneamento 3D para recriar e estampar carrocerias novas de carros que nem sequer foram vendidos na China, mas há riscos na compra",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/carros-classicos/como-chineses-clonam-e-vendem-carrocerias-novas-de-kombi-mustang-911-e-corolla/",
-      "data": "2026-12-19T11:54:34+00:00",
-      "imagem": "https://images.unsplash.com/photo-1592853625511-ad0edcc69c07?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjR8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk3NjU4NDAwfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Kahl Orr",
-      "credito_link": "https://unsplash.com/@kahlorr?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Lançamentos",
-      "titulo": "Validade da CNH por idade: quando o prazo é de 10, 5 ou 3 anos?",
-      "resumo": "O prazo de validade da carteira depende da idade do motorista no exame médico; veja como funciona cada faixa e o que pode reduzir esse prazo",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/auto-servico/validade-cnh-idade-renovacao-prorrogacao-2026/",
-      "data": "2026-12-19T10:00:33+00:00",
-      "imagem": "https://images.unsplash.com/photo-1555215695-3004980ad54e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8Mjl8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk3Njc5NDA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Jon Koop",
-      "credito_link": "https://unsplash.com/@jon_koop?utm_source=cx_car_noticias&utm_medium=referral",
       "fonte_foto": "Unsplash",
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     }
