@@ -2,6 +2,58 @@
   "noticias": [
     {
       "categoria": "Lançamentos",
+      "titulo": "XPeng L05 roda em testes no Brasil com 249 cv e pode ter motor a gasolina como gerador",
+      "resumo": "Após desembarcar no porto ainda camuflado, SUV grande chinês já roda nas estradas paulistas enquanto a fabricante contrata executivos e estuda montagem no país",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/segredo/xpeng-l05-flagrado-testes-interior-sao-paulo/",
+      "data": "2026-12-22T12:00:56+00:00",
+      "imagem": "https://images.unsplash.com/photo-1708516893277-232fb2bfb198?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjZ8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk3OTQzOTk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Adrian Newell",
+      "credito_link": "https://unsplash.com/@anewevisual?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Supercarros",
+      "titulo": "M1 nas Lojas: Renault Duster 1.6 Zen Plus tem porte de Compass e pacote de Kwid",
+      "resumo": "Versão básica apela para rodas de ferro e moldura no lugar do rádio para custar menos que um Tera",
+      "fonte": "Motor1 Brasil",
+      "link": "https://motor1.uol.com.br/features/819642/m1-nas-lojas-duster-basico/",
+      "data": "2026-12-22T11:00:00+00:00",
+      "imagem": "https://images.unsplash.com/photo-1469285994282-454ceb49e63c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjF8fHN1cGVyY2FyfGVufDB8MHx8fDE3OTc5NDM5OTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Andrew Pons",
+      "credito_link": "https://unsplash.com/@imandrewpons?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Lançamentos",
+      "titulo": "Por que a autonomia de um carro elétrico muda de um país para outro?",
+      "resumo": "Veja como o Inmetro calcula o alcance e o que influencia o consumo no dia a dia",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/auto-servico/por-que-autonomia-carro-eletrico-muda-pais-para-outro/",
+      "data": "2026-12-22T10:00:07+00:00",
+      "imagem": "https://images.unsplash.com/photo-1508974239320-0a029497e820?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTZ8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk3OTQzOTk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Yuvraj Singh",
+      "credito_link": "https://unsplash.com/@yxvi?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Supercarros",
+      "titulo": "Top 10: SUVs automáticos usados mais baratos que um Fiat Mobi 0km",
+      "resumo": "Modelos com até 10 anos de uso em 2027 podem ser alternativa a comprar um subcompacto novo",
+      "fonte": "Motor1 Brasil",
+      "link": "https://motor1.uol.com.br/features/819585/top-10-suvs-automaticos-baratos/",
+      "data": "2026-12-22T10:00:00+00:00",
+      "imagem": "https://images.unsplash.com/photo-1555215695-3004980ad54e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTR8fHN1cGVyY2FyfGVufDB8MHx8fDE3OTc5NDM5OTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Jon Koop",
+      "credito_link": "https://unsplash.com/@jon_koop?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Lançamentos",
       "titulo": "Carro elétrico pode passar por rua alagada? Veja os riscos para a bateria",
       "resumo": "Água pode comprometer o isolamento da alta tensão e atingir conectores e módulos",
       "fonte": "Quatro Rodas",
@@ -79,32 +131,6 @@
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     },
     {
-      "categoria": "Supercarros",
-      "titulo": "Mazda3 Spirit Racing é o hot hatch que a Mazda prepara, mas não quer chamar de Mazdaspeed",
-      "resumo": "Mazda3 Spirit Racing surge como hatch esportivo da linha Spirit Racing, distante do antigo Mazdaspeed 3 e focado em uso diário",
-      "fonte": "Motor1 Brasil",
-      "link": "https://motor1.uol.com.br/news/819554/mazda3-spirit-racing-tokyo-auto/",
-      "data": "2026-12-21T18:00:00+00:00",
-      "imagem": "https://images.unsplash.com/photo-1555215695-3004980ad54e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTR8fHN1cGVyY2FyfGVufDB8MHx8fDE3OTc4OTY3MTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Jon Koop",
-      "credito_link": "https://unsplash.com/@jon_koop?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Supercarros",
-      "titulo": "Tempestade na Espanha destrói 255 carros da BYD e deixa mais de 4 mil sob suspeita",
-      "resumo": "Ondas em El Musel atingem 4.472 veículos da BYD e destroem parte do quebra-mar durante a tempestade Diane",
-      "fonte": "Motor1 Brasil",
-      "link": "https://motor1.uol.com.br/news/819553/tempestade-diane-byd-espanha/",
-      "data": "2026-12-21T17:00:00+00:00",
-      "imagem": "https://images.unsplash.com/photo-1469285994282-454ceb49e63c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjF8fHN1cGVyY2FyfGVufDB8MHx8fDE3OTc4NzQxNDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Andrew Pons",
-      "credito_link": "https://unsplash.com/@imandrewpons?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
       "categoria": "Lançamentos",
       "titulo": "Ficou sem bateria na estrada? Carro elétrico nem sempre é guinchado até um carregador",
       "resumo": "EcoRodovias registrou 428 socorros a carros elétricos em 2026, um salto de 153%; concessionária pode remover carro descarregado para lugar sem carregador",
@@ -127,32 +153,6 @@
       "imagem": "https://images.unsplash.com/photo-1592853625601-bb9d23da12fc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjN8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk3ODk2NzEzfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "credito": "Kahl Orr",
       "credito_link": "https://unsplash.com/@kahlorr?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Lançamentos",
-      "titulo": "Ram Dakota tem até R$ 54.000 de desconto e diesel grátis por um ano",
-      "resumo": "Picape média da Ram baixa para R$ 275.990 nas versões Laramie e Night Edition com taxa zero; um dos benefícios é R$ 5.040 em combustível por um ano",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/descontos-e-promocoes/ram-dakota-desconto-54-mil-diesel-gratis/",
-      "data": "2026-12-21T12:31:47+00:00",
-      "imagem": "https://images.unsplash.com/photo-1773866117133-c0b3c85e2af1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8Nnx8c3BvcnRzJTIwY2FyfGVufDB8MHx8fDE3OTc4OTY3MTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Tyler H",
-      "credito_link": "https://unsplash.com/@tyler_excellent_photography?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Lançamentos",
-      "titulo": "IPVA 2027: veja os valores, descontos e datas do pagamento no Rio de Janeiro",
-      "resumo": "Governo do RJ divulga calendário do IPVA 2027 com desconto de 3% à vista e parcelamento em até três vezes",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/auto-servico/ipva-2027-veja-os-valores-descontos-e-datas-do-pagamento-no-rio-de-janeiro/",
-      "data": "2026-12-21T11:58:43+00:00",
-      "imagem": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTF8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk3ODk2NzEzfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Stefan Rodriguez",
-      "credito_link": "https://unsplash.com/@stefantakespictures?utm_source=cx_car_noticias&utm_medium=referral",
       "fonte_foto": "Unsplash",
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     }
