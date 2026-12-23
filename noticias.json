@@ -2,6 +2,45 @@
   "noticias": [
     {
       "categoria": "Lançamentos",
+      "titulo": "Venda de carros cresce 15,9% em 2026 e Brasil e supera 3 milhões de carros após 12 anos",
+      "resumo": "Volume atingido na última terça-feira repete patamar de 2014; crescimento, porém, foi tracionado por kits de carros importados em CKD e SKD",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/noticias/venda-de-carros-cresce-159-em-2026-e-brasil-e-supera-3-milhoes-de-carros-apos-12-anos/",
+      "data": "2026-12-23T13:00:09+00:00",
+      "imagem": "https://images.unsplash.com/photo-1773866117133-c0b3c85e2af1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8Nnx8c3BvcnRzJTIwY2FyfGVufDB8MHx8fDE3OTc5Njg4NDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Tyler H",
+      "credito_link": "https://unsplash.com/@tyler_excellent_photography?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Lançamentos",
+      "titulo": "Toyota Hilux 2027 parte dos R$ 273.990; veja todas as versões, preços e novos equipamentos",
+      "resumo": "Picape estreia em seis versões com motor 2.8 turbodiesel de 204 cv, preços entre R$ 273.990 e R$ 319.990 e promessa de versão elétrica",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/noticias/toyota-hilux-2027-precos-versoes-equipamentos/",
+      "data": "2026-12-23T12:41:39+00:00",
+      "imagem": "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8N3x8c3BvcnRzJTIwY2FyfGVufDB8MHx8fDE3OTc5Njg4NDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Joey Banks",
+      "credito_link": "https://unsplash.com/@joeyabanks?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Lançamentos",
+      "titulo": "Fluido de freio vence? Veja quando é preciso fazer a troca",
+      "resumo": "Completar o reservatório não substitui a troca; entenda como o serviço é feito",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/auto-servico/fluido-freio-vence-quando-troca/",
+      "data": "2026-12-23T09:55:06+00:00",
+      "imagem": "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8NXx8c3BvcnRzJTIwY2FyfGVufDB8MHx8fDE3OTc5Njg4NDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Peter Broomfield",
+      "credito_link": "https://unsplash.com/@peterbroomfield?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Lançamentos",
       "titulo": "Volvo XC60 2027 troca motores e roda mais como elétrico, mas não recarrega em qualquer lugar",
       "resumo": "Volvo dobra a bateria do novo XC60 e aprimora o seu visual para que o SUV continue sendo o líder de vendas da marca no mundo",
       "fonte": "Quatro Rodas",
@@ -36,45 +75,6 @@
       "imagem": "https://images.unsplash.com/photo-1562911791-c7a97b729ec5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTV8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk3OTY4ODQ3fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "credito": "Tim Meyer",
       "credito_link": "https://unsplash.com/@timmeyer?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Lançamentos",
-      "titulo": "Debaixo do capô ou da placa: 10 carros com locais inusitados para o bocal do tanque de combustível",
-      "resumo": "De porta-malas a colunas de teto: relembre soluções criativas e exóticas que montadoras usavam para esconder a tampa de abastecimento.",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/noticias/carros-classicos-bocal-tanque-inusitado/",
-      "data": "2026-12-22T13:00:57+00:00",
-      "imagem": "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTJ8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk3OTY4ODQ3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Aaron Huber",
-      "credito_link": "https://unsplash.com/@aahubs?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Lançamentos",
-      "titulo": "XPeng L05 roda em testes no Brasil com 249 cv e pode ter motor a gasolina como gerador",
-      "resumo": "Após desembarcar no porto ainda camuflado, SUV grande chinês já roda nas estradas paulistas enquanto a fabricante contrata executivos e estuda montagem no país",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/segredo/xpeng-l05-flagrado-testes-interior-sao-paulo/",
-      "data": "2026-12-22T12:00:56+00:00",
-      "imagem": "https://images.unsplash.com/photo-1708516893277-232fb2bfb198?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjZ8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk3OTQzOTk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Adrian Newell",
-      "credito_link": "https://unsplash.com/@anewevisual?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Lançamentos",
-      "titulo": "Por que a autonomia de um carro elétrico muda de um país para outro?",
-      "resumo": "Veja como o Inmetro calcula o alcance e o que influencia o consumo no dia a dia",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/auto-servico/por-que-autonomia-carro-eletrico-muda-pais-para-outro/",
-      "data": "2026-12-22T10:00:07+00:00",
-      "imagem": "https://images.unsplash.com/photo-1508974239320-0a029497e820?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTZ8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk3OTQzOTk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Yuvraj Singh",
-      "credito_link": "https://unsplash.com/@yxvi?utm_source=cx_car_noticias&utm_medium=referral",
       "fonte_foto": "Unsplash",
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     }
