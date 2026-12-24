@@ -1,6 +1,58 @@
 {
   "noticias": [
     {
+      "categoria": "Lançamentos",
+      "titulo": "Cadillac Escalade V8: dirigimos o SUV de até R$ 2,5 milhões que a GM sonha em vender no Brasil",
+      "resumo": "Exageros do SUV incluem V8 6.2 de 426 cv e tela de 55 polegadas, mas falta um detalhe para a homologação no Brasil",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/noticias/cadillac-escalade-v8-platinum-sport-impressoes-dirigir/",
+      "data": "2026-12-24T20:00:26+00:00",
+      "imagem": "https://images.unsplash.com/photo-1752560925914-269c6f90f0a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjJ8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk4MTQzOTYyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Luke Miller",
+      "credito_link": "https://unsplash.com/@bylukemiller?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Lançamentos",
+      "titulo": "EUA aprovam lei para barrar carros chineses até 2042 e pressionam mercado global",
+      "resumo": "Senado norte-americano aprova projeto que proíbe importação e comercialização de veículos da China, com reflexos diretos na Europa e na América Latina",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/noticias/eua-barram-carros-chineses-lei-2042/",
+      "data": "2026-12-24T18:00:36+00:00",
+      "imagem": "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTJ8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk4MTQzOTYyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Aaron Huber",
+      "credito_link": "https://unsplash.com/@aahubs?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Lançamentos",
+      "titulo": "Lepas L6: saiba como é o SUV chinês da nova marca do Grupo Chery no Brasil",
+      "resumo": "L6 é SUV médio inaugura a Lepas, sexta marca do Grupo Chery no país sob gestão da Omoda & Jaecoo, e tem Boreal como rival",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/noticias/lepas-l6-saiba-como-e-o-suv-chines-da-nova-marca-do-grupo-chery-no-brasil/",
+      "data": "2026-12-24T15:00:05+00:00",
+      "imagem": "https://images.unsplash.com/photo-1555215695-3004980ad54e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8Mjd8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk4MTQzOTYyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Jon Koop",
+      "credito_link": "https://unsplash.com/@jon_koop?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Supercarros",
+      "titulo": "Espanha em novembro: BYD Atto 2 já está no Top 10, enquanto MG lidera",
+      "resumo": "Confira como foram os emplacamentos no país ibérico no mês passado; discreta no Brasil, MG tem o carro mais vendido",
+      "fonte": "Motor1 Brasil",
+      "link": "https://motor1.uol.com.br/news/819958/carros-mais-vendidos-espanha-novembro-2026/",
+      "data": "2026-12-24T15:00:00+00:00",
+      "imagem": "https://images.unsplash.com/photo-1519440862171-af26cf8c2a85?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjR8fHN1cGVyY2FyfGVufDB8MHx8fDE3OTgxNDM5NjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Yuriy Bogdanov",
+      "credito_link": "https://unsplash.com/@profepix?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
       "categoria": "Supercarros",
       "titulo": "M1 nas Lojas: CAOA Chery Tiggo 5X Sport é SUV de entrada que nem parece de entrada",
       "resumo": "SUV de R$ 124.990 traz banco elétrico, painel macio e suspensão traseira independente na faixa de Tera e Avenger de entrada",
@@ -92,19 +144,6 @@
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     },
     {
-      "categoria": "Lançamentos",
-      "titulo": "Renault Boreal é o primeiro carro a conquistar cinco estrelas no novo protocolo do Latin NCAP",
-      "resumo": "SUV médio fabricado no Brasil atingiu 85,50% na proteção para adultos e pontuação máxima na frenagem autônoma",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/noticias/renault-boreal-e-o-primeiro-carro-a-conquistar-cinco-estrelas-no-novo-protocolo-do-latin-ncap/",
-      "data": "2026-12-23T21:00:10+00:00",
-      "imagem": "https://images.unsplash.com/photo-1511994477422-b69e44bd4ea9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8Mjl8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk3OTg0NDE2fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Chris Barbalis",
-      "credito_link": "https://unsplash.com/@cbarbalis?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
       "categoria": "Supercarros",
       "titulo": "CEO de montadora chinesa faz previsão catastrófica para marcas tradicionais",
       "resumo": "Executivo diz que Volkswagen já fracassou e prevê que apenas Toyota e Tesla sobreviverão na Austrália",
@@ -114,45 +153,6 @@
       "imagem": "https://images.unsplash.com/photo-1579508542697-bb18e7d9aeaa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8OXx8c3VwZXJjYXJ8ZW58MHwwfHx8MTc5ODA1NjIwM3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "credito": "Ildar Garifullin",
       "credito_link": "https://unsplash.com/@garilens?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Lançamentos",
-      "titulo": "BYD Dolphin Mini tem desconto até o fim do ano; veja o que muda na versão GL",
-      "resumo": "Oferta reduz preço da versão de entrada em R$ 9.000; hatch mantém 75 cv, mas autonomia é menor",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/carros-eletricos/byd-dolphin-mini-tem-desconto-ate-o-fim-do-ano-veja-o-que-muda-na-versao-gl/",
-      "data": "2026-12-23T18:37:06+00:00",
-      "imagem": "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8NXx8c3BvcnRzJTIwY2FyfGVufDB8MHx8fDE3OTgwNTYyMDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Peter Broomfield",
-      "credito_link": "https://unsplash.com/@peterbroomfield?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Supercarros",
-      "titulo": "Índia quer acabar com motos sem ABS já em 2028 e avança mais em segurança que o Brasil",
-      "resumo": "Proposta estende o sistema aos modelos de 100 a 125 cm³, exige dois capacetes por veículo e refletores laterais",
-      "fonte": "Motor1 Brasil",
-      "link": "https://motor1.uol.com.br/news/819913/india-abs-obrigatorio-motos-2028/",
-      "data": "2026-12-23T18:00:00+00:00",
-      "imagem": "https://images.unsplash.com/photo-1502161254066-6c74afbf07aa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTR8fHN1cGVyY2FyfGVufDB8MHx8fDE3OTgwNTYyMDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Blake Meyer",
-      "credito_link": "https://unsplash.com/@artisan_100?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Lançamentos",
-      "titulo": "Novo Hyundai i20 ganha quatro estrelas no Latin NCAP; veja o que faltou para a nota máxima",
-      "resumo": "Hatch compacto fabricado no Brasil se destacou nos impactos laterais e na frenagem autônoma, mas perdeu pontos na proteção infantil e por falta de ADAS de série",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/noticias/novo-hyundai-i20-quatro-estrelas-teste-latin-ncap/",
-      "data": "2026-12-23T14:20:58+00:00",
-      "imagem": "https://images.unsplash.com/photo-1506610654-064fbba4780c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8OHx8c3BvcnRzJTIwY2FyfGVufDB8MHx8fDE3OTgwNTYyMDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Florian Schneider",
-      "credito_link": "https://unsplash.com/@flotography?utm_source=cx_car_noticias&utm_medium=referral",
       "fonte_foto": "Unsplash",
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     }
