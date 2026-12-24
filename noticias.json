@@ -1,6 +1,32 @@
 {
   "noticias": [
     {
+      "categoria": "Lançamentos",
+      "titulo": "CNH depois dos 70 anos: veja os prazos e as regras para renovar a habilitação",
+      "resumo": "Entenda os códigos de restrição na habilitação, os prazos de validade e os exames exigidos",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/auto-servico/cnh-depois-70-anos-prazos-regras-renovar-habilitacao/",
+      "data": "2026-12-24T00:00:01+00:00",
+      "imagem": "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8OXx8c3BvcnRzJTIwY2FyfGVufDB8MHx8fDE3OTc5ODQ0MTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Dhiva Krishna",
+      "credito_link": "https://unsplash.com/@dhivakrishna?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Lançamentos",
+      "titulo": "Renault Boreal é o primeiro carro a conquistar cinco estrelas no novo protocolo do Latin NCAP",
+      "resumo": "SUV médio fabricado no Brasil atingiu 85,50% na proteção para adultos e pontuação máxima na frenagem autônoma",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/noticias/renault-boreal-e-o-primeiro-carro-a-conquistar-cinco-estrelas-no-novo-protocolo-do-latin-ncap/",
+      "data": "2026-12-23T21:00:10+00:00",
+      "imagem": "https://images.unsplash.com/photo-1511994477422-b69e44bd4ea9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8Mjl8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk3OTg0NDE2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Chris Barbalis",
+      "credito_link": "https://unsplash.com/@cbarbalis?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
       "categoria": "Supercarros",
       "titulo": "CEO de montadora chinesa faz previsão catastrófica para marcas tradicionais",
       "resumo": "Executivo diz que Volkswagen já fracassou e prevê que apenas Toyota e Tesla sobreviverão na Austrália",
@@ -127,32 +153,6 @@
       "imagem": "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8N3x8c3BvcnRzJTIwY2FyfGVufDB8MHx8fDE3OTc5Njg4NDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "credito": "Joey Banks",
       "credito_link": "https://unsplash.com/@joeyabanks?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Lançamentos",
-      "titulo": "Fluido de freio vence? Veja quando é preciso fazer a troca",
-      "resumo": "Completar o reservatório não substitui a troca; entenda como o serviço é feito",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/auto-servico/fluido-freio-vence-quando-troca/",
-      "data": "2026-12-23T09:55:06+00:00",
-      "imagem": "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8NXx8c3BvcnRzJTIwY2FyfGVufDB8MHx8fDE3OTc5Njg4NDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Peter Broomfield",
-      "credito_link": "https://unsplash.com/@peterbroomfield?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Lançamentos",
-      "titulo": "Volvo XC60 2027 troca motores e roda mais como elétrico, mas não recarrega em qualquer lugar",
-      "resumo": "Volvo dobra a bateria do novo XC60 e aprimora o seu visual para que o SUV continue sendo o líder de vendas da marca no mundo",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/testes/volvo-xc60-2027-bateria-41-kwh-avaliacao/",
-      "data": "2026-12-22T19:55:09+00:00",
-      "imagem": "https://images.unsplash.com/photo-1562911791-c7a97b729ec5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTV8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk3OTg0NDE2fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Tim Meyer",
-      "credito_link": "https://unsplash.com/@timmeyer?utm_source=cx_car_noticias&utm_medium=referral",
       "fonte_foto": "Unsplash",
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     }
