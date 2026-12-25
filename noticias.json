@@ -1,6 +1,71 @@
 {
   "noticias": [
     {
+      "categoria": "Supercarros",
+      "titulo": "Novo Fiat Argo X pode passar de R$ 137 mil com acessórios Mopar",
+      "resumo": "Catálogo inclui subwoofer, engate, projetor de logotipo e parafusos antifurto para as rodas",
+      "fonte": "Motor1 Brasil",
+      "link": "https://motor1.uol.com.br/news/820034/fiat-argox-ganha-acessorios-mopar/",
+      "data": "2026-12-25T14:00:00+00:00",
+      "imagem": "https://images.unsplash.com/photo-1554223090-7e482851df45?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjF8fHN1cGVyY2FyfGVufDB8MHx8fDE3OTgyMTA3MTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Håkon Sataøen",
+      "credito_link": "https://unsplash.com/@haakon?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Supercarros",
+      "titulo": "Do Argo X ao Yaris Cross: os 10 lançamentos que marcaram 2026",
+      "resumo": "Ao menos cinco marcas estrearam no Brasil em 2026, e a pressão chinesa fez até as veteranas mudarem seus planos",
+      "fonte": "Motor1 Brasil",
+      "link": "https://motor1.uol.com.br/news/819653/10-lancamentos-carros-brasil-2026/",
+      "data": "2026-12-25T13:00:00+00:00",
+      "imagem": "https://images.unsplash.com/photo-1611740801331-d8b5d6962822?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjB8fHN1cGVyY2FyfGVufDB8MHx8fDE3OTgyMTA3MTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Media Studio Hong Kong",
+      "credito_link": "https://unsplash.com/@mediastudiohk?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Lançamentos",
+      "titulo": "IPVA 2027: Veja os valores, descontos e datas do pagamento no Rio Grande do Sul",
+      "resumo": "IPVA 2027 no RS traz parcelamento via Pix Automático e desconto de até 26,21% para quitação antecipada.",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/noticias/ipva-2027-veja-os-valores-descontos-e-datas-do-pagamento-no-rio-grande-do-sul/",
+      "data": "2026-12-25T12:30:13+00:00",
+      "imagem": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MXx8c3BvcnRzJTIwY2FyfGVufDB8MHx8fDE3OTgyMTA3MTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Campbell",
+      "credito_link": "https://unsplash.com/@campful?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Supercarros",
+      "titulo": "Já dirigimos: Volvo XC40 2027 melhora em tecnologia, mas híbrido leve ainda bebe demais",
+      "resumo": "SUV será vendido novamente no Brasil em 2027 e aposta em motor 2.0 turbo com sistema híbrido leve de 48V",
+      "fonte": "Motor1 Brasil",
+      "link": "https://motor1.uol.com.br/reviews/819965/volvo-xc40-2027-teste-mhev/",
+      "data": "2026-12-25T12:00:00+00:00",
+      "imagem": "https://images.unsplash.com/photo-1579508542697-bb18e7d9aeaa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8OXx8c3VwZXJjYXJ8ZW58MHwwfHx8MTc5ODIxMDcxM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Ildar Garifullin",
+      "credito_link": "https://unsplash.com/@garilens?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Supercarros",
+      "titulo": "Lançado em 2001, Peugeot 307 teve família grande, alma de minivan e foi até para Stock Car",
+      "resumo": "Modelo nasceu para brigar com Golf e Astra e deu origem a uma perua de sete lugares, um sedã e até um conversível",
+      "fonte": "Motor1 Brasil",
+      "link": "https://motor1.uol.com.br/news/819815/peugeot-307-25-anos-historia/",
+      "data": "2026-12-25T11:29:41+00:00",
+      "imagem": "https://images.unsplash.com/photo-1519440862171-af26cf8c2a85?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjR8fHN1cGVyY2FyfGVufDB8MHx8fDE3OTgyMTA3MTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Yuriy Bogdanov",
+      "credito_link": "https://unsplash.com/@profepix?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
       "categoria": "Lançamentos",
       "titulo": "Por que a recarga de um carro elétrico fica mais lenta depois dos 80%?",
       "resumo": "Nível da bateria, temperatura e limite de cada modelo definem quanto tempo o elétrico fica parado no carregador",
@@ -79,19 +144,6 @@
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     },
     {
-      "categoria": "Supercarros",
-      "titulo": "Motor1.com Podcast #345: os melhores carros do ano e os destaques do mercado no Best Of The Best",
-      "resumo": "Premiação reuniu lançamentos de diferentes categorias e mostrou a força dos eletrificados",
-      "fonte": "Motor1 Brasil",
-      "link": "https://motor1.uol.com.br/features/819927/podcast-bestofthebest-2026-destaques-ano/",
-      "data": "2026-12-24T13:00:00+00:00",
-      "imagem": "https://images.unsplash.com/photo-1592853625511-ad0edcc69c07?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTZ8fHN1cGVyY2FyfGVufDB8MHx8fDE3OTgxMjMzNjl8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Kahl Orr",
-      "credito_link": "https://unsplash.com/@kahlorr?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
       "categoria": "Lançamentos",
       "titulo": "Onix Plus, Kwid, HB20 e Argo: quanto custam hoje os carros 1.0 mais econômicos de 2022",
       "resumo": "Modelos 1.0 com câmbio manual de Chevrolet, Hyundai, Fiat e Renault dominam lista de seminovos mais econômicos.",
@@ -101,58 +153,6 @@
       "imagem": "https://images.unsplash.com/photo-1562911791-c7a97b729ec5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTV8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk4MTIzMzY5fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "credito": "Tim Meyer",
       "credito_link": "https://unsplash.com/@timmeyer?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Supercarros",
-      "titulo": "Dossiê VW Tukan: o que já sabemos da picape anti-Toro que chega ao Brasil em 2027",
-      "resumo": "Desenvolvida no Brasil sobre a plataforma MQB, a nova picape chega no 1º semestre de 2027 estreando sistema híbrido",
-      "fonte": "Motor1 Brasil",
-      "link": "https://motor1.uol.com.br/news/819898/vw-tukan-sabemos-brasil-2027/",
-      "data": "2026-12-24T12:00:00+00:00",
-      "imagem": "https://images.unsplash.com/photo-1708516893277-232fb2bfb198?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjZ8fHN1cGVyY2FyfGVufDB8MHx8fDE3OTgxMjMzNjl8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Adrian Newell",
-      "credito_link": "https://unsplash.com/@anewevisual?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Supercarros",
-      "titulo": "Teste: VW Tera 200TSI 2027 ficou mais potente e rápido, mas gasta mais para isso; veja os números",
-      "resumo": "Motor 1.0 turbo mais potente e novo câmbio de oito marchas melhoraram o SUV mais do que os números podem indicar",
-      "fonte": "Motor1 Brasil",
-      "link": "https://motor1.uol.com.br/reviews/819788/teste-vw-tera-200tsi-consumo/",
-      "data": "2026-12-24T11:00:00+00:00",
-      "imagem": "https://images.unsplash.com/photo-1519440862171-af26cf8c2a85?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjR8fHN1cGVyY2FyfGVufDB8MHx8fDE3OTgxMjMzNjl8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Yuriy Bogdanov",
-      "credito_link": "https://unsplash.com/@profepix?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Lançamentos",
-      "titulo": "Viagem longa de carro elétrico: como planejar a rota e as paradas",
-      "resumo": "Saiba como calcular a energia necessária entre duas paradas, considerando a carga na saída e a reserva na chegada",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/auto-servico/viagem-carro-eletrico-rota-paradas/",
-      "data": "2026-12-24T10:00:38+00:00",
-      "imagem": "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTJ8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk4MTIzMzY5fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Aaron Huber",
-      "credito_link": "https://unsplash.com/@aahubs?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Supercarros",
-      "titulo": "CEO de montadora chinesa faz previsão catastrófica para marcas tradicionais",
-      "resumo": "Executivo diz que Volkswagen já fracassou e prevê que apenas Toyota e Tesla sobreviverão na Austrália",
-      "fonte": "Motor1 Brasil",
-      "link": "https://motor1.uol.com.br/news/819790/ceo-chines-preve-fim-marcas-tradicionais/",
-      "data": "2026-12-23T19:00:00+00:00",
-      "imagem": "https://images.unsplash.com/photo-1579508542697-bb18e7d9aeaa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8OXx8c3VwZXJjYXJ8ZW58MHwwfHx8MTc5ODA1NjIwM3ww&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Ildar Garifullin",
-      "credito_link": "https://unsplash.com/@garilens?utm_source=cx_car_noticias&utm_medium=referral",
       "fonte_foto": "Unsplash",
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     }
