@@ -1,6 +1,45 @@
 {
   "noticias": [
     {
+      "categoria": "Lançamentos",
+      "titulo": "Ferrari F50 foi roubada na Itália, vendida no Japão, apreendida nos EUA e vale milhões",
+      "resumo": "Comprada por € 260.000 em 2003 e negociada por US$ 2 milhões anos depois, esportiva segue em depósito em Nova York",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/noticias/ferrari-f50-foi-roubada-na-italia-vendida-no-japao-apreendida-nos-eua-e-vale-milhoes/",
+      "data": "2026-12-25T18:00:14+00:00",
+      "imagem": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MXx8c3BvcnRzJTIwY2FyfGVufDB8MHx8fDE3OTgyMzA0NDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Campbell",
+      "credito_link": "https://unsplash.com/@campful?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Lançamentos",
+      "titulo": "Toyota pode se unir à Nissan na produção de híbridos para frear avanço da BYD",
+      "resumo": "Segundo o jornal japonês Nikkei, conversas ainda estão em fase inicial e visam reduzir custos nos EUA",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/noticias/toyota-pode-se-unir-a-nissan-na-producao-de-hibridos-para-frear-avanco-da-byd/",
+      "data": "2026-12-25T15:00:27+00:00",
+      "imagem": "https://images.unsplash.com/photo-1542362567-b07e54358753?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8Mnx8c3BvcnRzJTIwY2FyfGVufDB8MHx8fDE3OTgyMzA0NDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Olav Tvedt",
+      "credito_link": "https://unsplash.com/@olav_tvedt?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Supercarros",
+      "titulo": "Proconve L8: novas regras de emissões vão pressionar montadoras a mudar motores em 2027",
+      "resumo": "Segunda etapa do programa reduz as metas médias de poluentes; híbridos e elétricos podem ganhar espaço na estratégia das fabricantes",
+      "fonte": "Motor1 Brasil",
+      "link": "https://motor1.uol.com.br/news/819964/regras-emissoes-2027-proconvel8-hibridos/",
+      "data": "2026-12-25T15:00:00+00:00",
+      "imagem": "https://images.unsplash.com/photo-1555215695-3004980ad54e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTJ8fHN1cGVyY2FyfGVufDB8MHx8fDE3OTgyMzA0NDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Jon Koop",
+      "credito_link": "https://unsplash.com/@jon_koop?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
       "categoria": "Supercarros",
       "titulo": "Novo Fiat Argo X pode passar de R$ 137 mil com acessórios Mopar",
       "resumo": "Catálogo inclui subwoofer, engate, projetor de logotipo e parafusos antifurto para as rodas",
@@ -105,19 +144,6 @@
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     },
     {
-      "categoria": "Lançamentos",
-      "titulo": "Lepas L6: saiba como é o SUV chinês da nova marca do Grupo Chery no Brasil",
-      "resumo": "L6 é SUV médio inaugura a Lepas, sexta marca do Grupo Chery no país sob gestão da Omoda & Jaecoo, e tem Boreal como rival",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/noticias/lepas-l6-saiba-como-e-o-suv-chines-da-nova-marca-do-grupo-chery-no-brasil/",
-      "data": "2026-12-24T15:00:05+00:00",
-      "imagem": "https://images.unsplash.com/photo-1555215695-3004980ad54e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8Mjd8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk4MTQzOTYyfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Jon Koop",
-      "credito_link": "https://unsplash.com/@jon_koop?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
       "categoria": "Supercarros",
       "titulo": "Espanha em novembro: BYD Atto 2 já está no Top 10, enquanto MG lidera",
       "resumo": "Confira como foram os emplacamentos no país ibérico no mês passado; discreta no Brasil, MG tem o carro mais vendido",
@@ -127,32 +153,6 @@
       "imagem": "https://images.unsplash.com/photo-1519440862171-af26cf8c2a85?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjR8fHN1cGVyY2FyfGVufDB8MHx8fDE3OTgxNDM5NjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "credito": "Yuriy Bogdanov",
       "credito_link": "https://unsplash.com/@profepix?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Supercarros",
-      "titulo": "M1 nas Lojas: CAOA Chery Tiggo 5X Sport é SUV de entrada que nem parece de entrada",
-      "resumo": "SUV de R$ 124.990 traz banco elétrico, painel macio e suspensão traseira independente na faixa de Tera e Avenger de entrada",
-      "fonte": "Motor1 Brasil",
-      "link": "https://motor1.uol.com.br/features/819966/m1-nas-lojas-tiggo5x-sport/",
-      "data": "2026-12-24T14:00:00+00:00",
-      "imagem": "https://images.unsplash.com/photo-1618863099278-75222d755814?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTV8fHN1cGVyY2FyfGVufDB8MHx8fDE3OTgxMjMzNjl8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Aaron Huber",
-      "credito_link": "https://unsplash.com/@aahubs?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Lançamentos",
-      "titulo": "Onix Plus, Kwid, HB20 e Argo: quanto custam hoje os carros 1.0 mais econômicos de 2022",
-      "resumo": "Modelos 1.0 com câmbio manual de Chevrolet, Hyundai, Fiat e Renault dominam lista de seminovos mais econômicos.",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/carros-usados/carros-usados-economicos-2022-consumo-fipe/",
-      "data": "2026-12-24T12:30:33+00:00",
-      "imagem": "https://images.unsplash.com/photo-1562911791-c7a97b729ec5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTV8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk4MTIzMzY5fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Tim Meyer",
-      "credito_link": "https://unsplash.com/@timmeyer?utm_source=cx_car_noticias&utm_medium=referral",
       "fonte_foto": "Unsplash",
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     }
