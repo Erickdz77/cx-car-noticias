@@ -2,6 +2,45 @@
   "noticias": [
     {
       "categoria": "Lançamentos",
+      "titulo": "IPVA 2027: Veja os valores, descontos e datas do pagamento na Bahia",
+      "resumo": "Motoristas poderão garantir desconto de até 15% no pagamento à vista, enquanto o parcelamento poderá ser feito em até cinco vezes, conforme o final da placa",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/noticias/ipva-2027-veja-os-valores-descontos-e-datas-do-pagamento-na-bahia/",
+      "data": "2026-12-26T12:30:28+00:00",
+      "imagem": "https://images.unsplash.com/photo-1485291571150-772bcfc10da5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTh8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk4MjkyMDY1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Samuele Errico Piccarini",
+      "credito_link": "https://unsplash.com/@samuele_piccarini?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Supercarros",
+      "titulo": "Avaliação do dono: como é conviver com um MG4 Urban no dia a dia?",
+      "resumo": "Em quase quatro meses, hatch substituiu um Compass, encarou viagens em família e precisou voltar à oficina",
+      "fonte": "Motor1 Brasil",
+      "link": "https://motor1.uol.com.br/reviews/820035/teste-especial-longo-mg4-urban/",
+      "data": "2026-12-26T11:09:00+00:00",
+      "imagem": "https://images.unsplash.com/photo-1773866117133-c0b3c85e2af1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8Nnx8c3VwZXJjYXJ8ZW58MHwwfHx8MTc5ODI5MjA2NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Tyler H",
+      "credito_link": "https://unsplash.com/@tyler_excellent_photography?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Lançamentos",
+      "titulo": "Carro elétrico pode carregar na tomada de casa? Veja os cuidados",
+      "resumo": "Saiba quais são os cuidados essenciais, riscos e regras para carregar carros elétricos em tomadas residenciais",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/auto-servico/carro-eletrico-pode-carregar-na-tomada-de-casa-veja-os-cuidados/",
+      "data": "2026-12-26T10:00:00+00:00",
+      "imagem": "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8NXx8c3BvcnRzJTIwY2FyfGVufDB8MHx8fDE3OTgyOTIwNjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Peter Broomfield",
+      "credito_link": "https://unsplash.com/@peterbroomfield?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Lançamentos",
       "titulo": "Como descobrir se o posto está entregando menos combustível do que cobra",
       "resumo": "Saiba como pedir o teste de 20 litros na bomba de combustível, quais são as regras do Inmetro e como denunciar erros",
       "fonte": "Quatro Rodas",
@@ -92,19 +131,6 @@
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     },
     {
-      "categoria": "Lançamentos",
-      "titulo": "IPVA 2027: Veja os valores, descontos e datas do pagamento no Rio Grande do Sul",
-      "resumo": "IPVA 2027 no RS traz parcelamento via Pix Automático e desconto de até 26,21% para quitação antecipada.",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/noticias/ipva-2027-veja-os-valores-descontos-e-datas-do-pagamento-no-rio-grande-do-sul/",
-      "data": "2026-12-25T12:30:13+00:00",
-      "imagem": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MXx8c3BvcnRzJTIwY2FyfGVufDB8MHx8fDE3OTgyMTA3MTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Campbell",
-      "credito_link": "https://unsplash.com/@campful?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
       "categoria": "Supercarros",
       "titulo": "Já dirigimos: Volvo XC40 2027 melhora em tecnologia, mas híbrido leve ainda bebe demais",
       "resumo": "SUV será vendido novamente no Brasil em 2027 e aposta em motor 2.0 turbo com sistema híbrido leve de 48V",
@@ -125,32 +151,6 @@
       "link": "https://motor1.uol.com.br/news/819815/peugeot-307-25-anos-historia/",
       "data": "2026-12-25T11:29:41+00:00",
       "imagem": "https://images.unsplash.com/photo-1519440862171-af26cf8c2a85?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjR8fHN1cGVyY2FyfGVufDB8MHx8fDE3OTgyMTA3MTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Yuriy Bogdanov",
-      "credito_link": "https://unsplash.com/@profepix?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Lançamentos",
-      "titulo": "Por que a recarga de um carro elétrico fica mais lenta depois dos 80%?",
-      "resumo": "Nível da bateria, temperatura e limite de cada modelo definem quanto tempo o elétrico fica parado no carregador",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/auto-servico/por-que-recarga-carro-eletrico-mais-lenta-depois-80/",
-      "data": "2026-12-25T00:00:10+00:00",
-      "imagem": "https://images.unsplash.com/photo-1519440862171-af26cf8c2a85?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8Mjh8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk4MDcyNjE0fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Yuriy Bogdanov",
-      "credito_link": "https://unsplash.com/@profepix?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Supercarros",
-      "titulo": "Espanha em novembro: BYD Atto 2 já está no Top 10, enquanto MG lidera",
-      "resumo": "Confira como foram os emplacamentos no país ibérico no mês passado; discreta no Brasil, MG tem o carro mais vendido",
-      "fonte": "Motor1 Brasil",
-      "link": "https://motor1.uol.com.br/news/819958/carros-mais-vendidos-espanha-novembro-2026/",
-      "data": "2026-12-24T15:00:00+00:00",
-      "imagem": "https://images.unsplash.com/photo-1519440862171-af26cf8c2a85?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjR8fHN1cGVyY2FyfGVufDB8MHx8fDE3OTgxNDM5NjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "credito": "Yuriy Bogdanov",
       "credito_link": "https://unsplash.com/@profepix?utm_source=cx_car_noticias&utm_medium=referral",
       "fonte_foto": "Unsplash",
