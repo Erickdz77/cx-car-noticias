@@ -2,6 +2,58 @@
   "noticias": [
     {
       "categoria": "Lançamentos",
+      "titulo": "Audi terá seu primeiro SUV sobre chassi até 2030 para rivalizar com o Land Rover Defender",
+      "resumo": "Audi investe US$ 800 milhões para lançar SUV com apelo off-road inédito e rivalizar com Mercedes Classe G e Defender",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/noticias/audi-tera-seu-primeiro-suv-sobre-chassi-ate-2030-para-rivalizar-com-o-land-rover-defender/",
+      "data": "2026-12-27T20:00:10+00:00",
+      "imagem": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MXx8c3BvcnRzJTIwY2FyfGVufDB8MHx8fDE3OTgzMTAxNjl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Campbell",
+      "credito_link": "https://unsplash.com/@campful?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Lançamentos",
+      "titulo": "Hyundai Creta 2027 tem descontos de até R$ 32.400 em dezembro; veja todos os preços",
+      "resumo": "Toda a linha do SUV conta com abatimentos especiais no fim de ano, que chegam a R$ 32.400 na versão Limited",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/descontos-e-promocoes/hyundai-creta-2027-tem-descontos-de-ate-r-32-400-em-dezembro-veja-todos-os-precos/",
+      "data": "2026-12-27T18:00:48+00:00",
+      "imagem": "https://images.unsplash.com/photo-1519440862171-af26cf8c2a85?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8Mjh8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk4MzEwMTY5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Yuriy Bogdanov",
+      "credito_link": "https://unsplash.com/@profepix?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Lançamentos",
+      "titulo": "Por que apontar o ar-condicionado para o rosto piora o resfriamento do carro no verão",
+      "resumo": "Do uso correto do botão de recirculação ao desligamento temporário do start-stop, veja como acelerar o resfriamento da cabine e evitar consumo de combustível",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/auto-servico/como-resfriar-carro-rapido-calor-ar-condicionado-consumo/",
+      "data": "2026-12-27T16:53:13+00:00",
+      "imagem": "https://images.unsplash.com/photo-1562911791-c7a97b729ec5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTV8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk4MzEwMTY5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Tim Meyer",
+      "credito_link": "https://unsplash.com/@timmeyer?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Supercarros",
+      "titulo": "Nissan GT-R pode voltar híbrido com o V6 do antigo Godzilla",
+      "resumo": "Executivo da marca já levantou a possibilidade de reaproveitar o bloco do R35 na próxima geração do esportivo",
+      "fonte": "Motor1 Brasil",
+      "link": "https://motor1.uol.com.br/news/820070/nissan-gtr-r36-eletrico-hibrido/",
+      "data": "2026-12-27T15:01:00+00:00",
+      "imagem": "https://images.unsplash.com/photo-1502161254066-6c74afbf07aa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTR8fHN1cGVyY2FyfGVufDB8MHx8fDE3OTgzMTAxNjl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Blake Meyer",
+      "credito_link": "https://unsplash.com/@artisan_100?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Lançamentos",
       "titulo": "Estacionar na ladeira colocando direto em ‘P’: o erro no câmbio automático que custa caro",
       "resumo": "Jogar todo o peso do carro sobre a pequena trava interna da transmissão acelera o desgaste do conjunto e explica aquele tranco ao desengatar a marcha",
       "fonte": "Quatro Rodas",
@@ -10,6 +62,19 @@
       "imagem": "https://images.unsplash.com/photo-1571607388263-1044f9ea01dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjB8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk4MjQ0NjgwfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "credito": "Felipe Simo",
       "credito_link": "https://unsplash.com/@felipesimo?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Supercarros",
+      "titulo": "Chery amplia família QQ com hatch cheio de estilo e dotado de LiDAR",
+      "resumo": "QQ5 ficará acima do QQ3, modelo cotado para ser produzido no Brasil",
+      "fonte": "Motor1 Brasil",
+      "link": "https://motor1.uol.com.br/news/820083/chery-lanca-mais-um-qq/",
+      "data": "2026-12-27T14:01:00+00:00",
+      "imagem": "https://images.unsplash.com/photo-1566008885218-90abf9200ddb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTh8fHN1cGVyY2FyfGVufDB8MHx8fDE3OTgzMTAxNjl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Lance Asper",
+      "credito_link": "https://unsplash.com/@lance_asper?utm_source=cx_car_noticias&utm_medium=referral",
       "fonte_foto": "Unsplash",
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     },
@@ -79,45 +144,6 @@
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     },
     {
-      "categoria": "Lançamentos",
-      "titulo": "Quem tem vista cansada precisa usar óculos para dirigir?",
-      "resumo": "Veja quando a presbiopia interfere na condução e em quais casos a CNH exige o uso obrigatório de lentes",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/auto-servico/quem-tem-vista-cansada-precisa-usar-oculos-para-dirigir/",
-      "data": "2026-12-27T00:00:37+00:00",
-      "imagem": "https://images.unsplash.com/photo-1592853625597-7d17be820d0c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MzB8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk4MzM3NDgxfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Kahl Orr",
-      "credito_link": "https://unsplash.com/@kahlorr?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Lançamentos",
-      "titulo": "Governo adia metas ambientais do Mover até 2030, mas aperta cerco a autopeças importadas",
-      "resumo": "Portarias do MDIC dão mais tempo para a primeira entrega ambiental das montadoras, mantêm o malus indefinido e criam novas regras para peças importadas",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/noticias/governo-adia-metas-ambientais-do-mover-ate-2030-mas-aperta-cerco-a-autopecas-importadas/",
-      "data": "2026-12-26T22:17:00+00:00",
-      "imagem": "https://images.unsplash.com/photo-1752560925914-269c6f90f0a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjJ8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk4MjQ0NjgwfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Luke Miller",
-      "credito_link": "https://unsplash.com/@bylukemiller?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Lançamentos",
-      "titulo": "Nissan GT-R R36 pode resgatar faróis redondos clássicos e ganhar motorização V6 biturbo híbrida",
-      "resumo": "Limitações das baterias atuais fariam a marca japonesa recuar do conceito Hyper Force",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/noticias/nissan-gt-r-r36-pode-ser-hibrido-v6-biturbo/",
-      "data": "2026-12-26T22:00:36+00:00",
-      "imagem": "https://images.unsplash.com/photo-1502161254066-6c74afbf07aa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjZ8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk4MjQ0NjgwfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Blake Meyer",
-      "credito_link": "https://unsplash.com/@artisan_100?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
       "categoria": "Supercarros",
       "titulo": "Semana Motor1.com: Lepas confirma L6 no Brasil em 2027, picape da Chery e mais",
       "resumo": "Semana ainda teve elétricos chineses mais caros, VW Tera a etanol e novo Hyundai i20, além de novidades para motos e carros elétricos",
@@ -127,32 +153,6 @@
       "imagem": "https://images.unsplash.com/photo-1542362567-b07e54358753?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MXx8c3VwZXJjYXJ8ZW58MHwwfHx8MTc5ODIxMDcxM3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "credito": "Olav Tvedt",
       "credito_link": "https://unsplash.com/@olav_tvedt?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Supercarros",
-      "titulo": "Esqueça os carros baratos: chinesas agora querem os milionários brasileiros",
-      "resumo": "Novas marcas terão superesportivos de mais de 1.000 cv, jipões e minivans dignas de jatinhos executivos",
-      "fonte": "Motor1 Brasil",
-      "link": "https://motor1.uol.com.br/news/819925/carros-chineses-luxo-brasil-2027/",
-      "data": "2026-12-26T15:00:00+00:00",
-      "imagem": "https://images.unsplash.com/photo-1532581140115-3e355d1ed1de?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8NXx8c3VwZXJjYXJ8ZW58MHwwfHx8MTc5ODIxMDcxM3ww&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Kevin Bhagat",
-      "credito_link": "https://unsplash.com/@kevnbhagat?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Supercarros",
-      "titulo": "Dossiê BYD Mako: como Camaçari ensinará chinesas a fazer picapes para o mundo",
-      "resumo": "Pensada e criada pelo time local da marca, picape é só a primeira de uma série de produtos feitos pensados para o Brasil",
-      "fonte": "Motor1 Brasil",
-      "link": "https://motor1.uol.com.br/news/819972/tudo-que-sabemos-byd-mako/",
-      "data": "2026-12-26T13:00:00+00:00",
-      "imagem": "https://images.unsplash.com/photo-1554223090-7e482851df45?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjF8fHN1cGVyY2FyfGVufDB8MHx8fDE3OTgyMTA3MTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Håkon Sataøen",
-      "credito_link": "https://unsplash.com/@haakon?utm_source=cx_car_noticias&utm_medium=referral",
       "fonte_foto": "Unsplash",
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     }
