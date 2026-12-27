@@ -2,6 +2,19 @@
   "noticias": [
     {
       "categoria": "Lançamentos",
+      "titulo": "Quem tem vista cansada precisa usar óculos para dirigir?",
+      "resumo": "Veja quando a presbiopia interfere na condução e em quais casos a CNH exige o uso obrigatório de lentes",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/auto-servico/quem-tem-vista-cansada-precisa-usar-oculos-para-dirigir/",
+      "data": "2026-12-27T00:00:37+00:00",
+      "imagem": "https://images.unsplash.com/photo-1592853625597-7d17be820d0c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MzB8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk4MzM3NDgxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Kahl Orr",
+      "credito_link": "https://unsplash.com/@kahlorr?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Lançamentos",
       "titulo": "Governo adia metas ambientais do Mover até 2030, mas aperta cerco a autopeças importadas",
       "resumo": "Portarias do MDIC dão mais tempo para a primeira entrega ambiental das montadoras, mantêm o malus indefinido e criam novas regras para peças importadas",
       "fonte": "Quatro Rodas",
@@ -101,19 +114,6 @@
       "imagem": "https://images.unsplash.com/photo-1554223090-7e482851df45?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjF8fHN1cGVyY2FyfGVufDB8MHx8fDE3OTgyMTA3MTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "credito": "Håkon Sataøen",
       "credito_link": "https://unsplash.com/@haakon?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Lançamentos",
-      "titulo": "IPVA 2027: Veja os valores, descontos e datas do pagamento na Bahia",
-      "resumo": "Motoristas poderão garantir desconto de até 15% no pagamento à vista, enquanto o parcelamento poderá ser feito em até cinco vezes, conforme o final da placa",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/noticias/ipva-2027-veja-os-valores-descontos-e-datas-do-pagamento-na-bahia/",
-      "data": "2026-12-26T12:30:28+00:00",
-      "imagem": "https://images.unsplash.com/photo-1485291571150-772bcfc10da5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTh8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk4MjkyMDY1fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Samuele Errico Piccarini",
-      "credito_link": "https://unsplash.com/@samuele_piccarini?utm_source=cx_car_noticias&utm_medium=referral",
       "fonte_foto": "Unsplash",
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     },
