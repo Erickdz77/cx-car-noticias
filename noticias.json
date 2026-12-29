@@ -1,6 +1,58 @@
 {
   "noticias": [
     {
+      "categoria": "Supercarros",
+      "titulo": "VW Golf GTI série TCR, de 290 cv, vira viatura policial na França",
+      "resumo": "Apreendido pela Justiça, raro esportivo agora faz patrulhamento rodoviário",
+      "fonte": "Motor1 Brasil",
+      "link": "https://motor1.uol.com.br/news/820368/vw-golf-gti-vira-viatura/",
+      "data": "2026-12-29T20:46:14+00:00",
+      "imagem": "https://images.unsplash.com/photo-1554223090-7e482851df45?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjF8fHN1cGVyY2FyfGVufDB8MHx8fDE3OTg0ODIzODN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Håkon Sataøen",
+      "credito_link": "https://unsplash.com/@haakon?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Lançamentos",
+      "titulo": "VW ID. Polo é hatch elétrico que combate os chineses e agrada aos tradicionais",
+      "resumo": "Hatch mostra que os alemães sabem combater os chineses, mas ainda esbarra em questões (principalmente) burocráticas e de custos para o Brasil",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/carros-eletricos/vw-id-polo-e-hatch-eletrico-que-combate-os-chineses-e-agrada-aos-tradicionais/",
+      "data": "2026-12-29T20:00:36+00:00",
+      "imagem": "https://images.unsplash.com/photo-1553440569-bcc63803a83d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTl8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk4NDE3ODM4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Håkon Sataøen",
+      "credito_link": "https://unsplash.com/@haakon?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Supercarros",
+      "titulo": "Toyota premia desenhos de carros com Nintendo Switch e até R$ 28 mil",
+      "resumo": "Concurso Carro dos Sonhos tem três categorias por faixa etária e levará nove trabalhos brasileiros à etapa mundial",
+      "fonte": "Motor1 Brasil",
+      "link": "https://motor1.uol.com.br/news/820342/concurso-desenho-carros-toyota-premio/",
+      "data": "2026-12-29T18:01:00+00:00",
+      "imagem": "https://images.unsplash.com/photo-1555215695-3004980ad54e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTJ8fHN1cGVyY2FyfGVufDB8MHx8fDE3OTg0ODIzODN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Jon Koop",
+      "credito_link": "https://unsplash.com/@jon_koop?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Supercarros",
+      "titulo": "Multas de trânsito serão notificadas pelo celular a partir de 2027; veja o que muda",
+      "resumo": "Notificação digital passa a ser o padrão em 1º de janeiro, mas correspondências pelos Correios não serão totalmente extintas",
+      "fonte": "Motor1 Brasil",
+      "link": "https://motor1.uol.com.br/news/820335/multas-transito-notificacao-celular-2027/",
+      "data": "2026-12-29T17:00:00+00:00",
+      "imagem": "https://images.unsplash.com/photo-1532581140115-3e355d1ed1de?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8NXx8c3VwZXJjYXJ8ZW58MHwwfHx8MTc5ODQ4MjM4M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Kevin Bhagat",
+      "credito_link": "https://unsplash.com/@kevnbhagat?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
       "categoria": "Lançamentos",
       "titulo": "Projeto de lei na Argentina quer proibir carros chineses e tem os EUA como ‘inspiração’",
       "resumo": "Texto prevê barrar carros elétricos e híbridos de origem chinesa por dez anos para proteger indústria local",
@@ -53,19 +105,6 @@
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     },
     {
-      "categoria": "Supercarros",
-      "titulo": "Fiat 500 Hybrid: como anda a versão com motor 1.0 aspirado de Argo X, MHEV e câmbio manual",
-      "resumo": "Feito em Mirafiori, como o 500, não deveria existir, mas na Fiat decidiram transformá-lo de elétrico em híbrido para todos",
-      "fonte": "Motor1 Brasil",
-      "link": "https://motor1.uol.com.br/reviews/820111/avaliacao-fiat-500-hibrido-aspirado/",
-      "data": "2026-12-29T13:00:00+00:00",
-      "imagem": "https://images.unsplash.com/photo-1708516893277-232fb2bfb198?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjZ8fHN1cGVyY2FyfGVufDB8MHx8fDE3OTg0MDQ3MjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Adrian Newell",
-      "credito_link": "https://unsplash.com/@anewevisual?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
       "categoria": "Lançamentos",
       "titulo": "VW ID. Up: carro elétrico barato revive nome popular para ter força contra os chineses",
       "resumo": "Versão de produção do conceito ID. EVERY1 segue nova estratégia de nomes da família ID., mas ainda há muito a se saber sobre o compacto europeu",
@@ -92,32 +131,6 @@
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     },
     {
-      "categoria": "Supercarros",
-      "titulo": "Quais marcas chinesas que chegaram ao Brasil em 2026? Veja os modelos",
-      "resumo": "Jetour, Changan, BAIC, Dongfeng e IM Motors ampliaram a presença chinesa no país, mas nem todas já entregam carros",
-      "fonte": "Motor1 Brasil",
-      "link": "https://motor1.uol.com.br/news/820065/marcas-chinesas-brasil-2026-novidades/",
-      "data": "2026-12-29T12:00:00+00:00",
-      "imagem": "https://images.unsplash.com/photo-1618863099278-75222d755814?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTV8fHN1cGVyY2FyfGVufDB8MHx8fDE3OTg0MDQ3MjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Aaron Huber",
-      "credito_link": "https://unsplash.com/@aahubs?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Supercarros",
-      "titulo": "Agora é oficial: VW confirma volta do Up para enfrentar BYD Dolphin Mini",
-      "resumo": "Seguindo os passos do ID.Polo, novo hatch vai focar nos elétricos pequenos e estreia na Europa em 2027",
-      "fonte": "Motor1 Brasil",
-      "link": "https://motor1.uol.com.br/news/820241/eletrico-barato-vw-id-up/",
-      "data": "2026-12-29T11:00:00+00:00",
-      "imagem": "https://images.unsplash.com/photo-1530906358829-e84b2769270f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8Mjl8fHN1cGVyY2FyfGVufDB8MHx8fDE3OTg0MDQ3MjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Karol",
-      "credito_link": "https://unsplash.com/@kkkkkkkkkkkk_?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
       "categoria": "Lançamentos",
       "titulo": "Farol opaco e amarelado dá multa? Entenda quando é preciso trocar",
       "resumo": "Lentes opacas ou danificadas podem comprometer a iluminação do veículo; entenda o que diz a legislação e quando a substituição é necessária",
@@ -140,19 +153,6 @@
       "imagem": "https://images.unsplash.com/photo-1494905998402-395d579af36f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTZ8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk4NTA5NzE3fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "credito": "Lance Asper",
       "credito_link": "https://unsplash.com/@lance_asper?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Lançamentos",
-      "titulo": "Brasil é o maior importador de carros chineses do mundo e estoque passa de 500.000 unidades",
-      "resumo": "Brasil se tornou o país que mais recebe carros de montadoras chinesas: elas respondem por 88% do total, contra 3,1% do segundo lugar, a Alemanha",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/auto-servico/brasil-e-o-maior-importador-de-carros-chineses-do-mundo-e-estoque-passa-de-500-000-unidades/",
-      "data": "2026-12-28T22:30:25+00:00",
-      "imagem": "https://images.unsplash.com/photo-1485291571150-772bcfc10da5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTh8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk4NTA5NzE3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Samuele Errico Piccarini",
-      "credito_link": "https://unsplash.com/@samuele_piccarini?utm_source=cx_car_noticias&utm_medium=referral",
       "fonte_foto": "Unsplash",
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     }
