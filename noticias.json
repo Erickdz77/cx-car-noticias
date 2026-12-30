@@ -1,6 +1,19 @@
 {
   "noticias": [
     {
+      "categoria": "Lançamentos",
+      "titulo": "Emprestar o carro: quando o dono pode ser multado ou responder por um crime?",
+      "resumo": "CNH suspensa, vencida ou de outra categoria têm consequências diferentes; veja como a lei trata cada caso em caso de empréstimo",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/auto-servico/emprestar-carro-dono-multado-responder-crime/",
+      "data": "2026-12-30T00:00:32+00:00",
+      "imagem": "https://images.unsplash.com/photo-1485291571150-772bcfc10da5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTh8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk4NTg1MTYyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Samuele Errico Piccarini",
+      "credito_link": "https://unsplash.com/@samuele_piccarini?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
       "categoria": "Supercarros",
       "titulo": "VW Golf GTI série TCR, de 290 cv, vira viatura policial na França",
       "resumo": "Apreendido pela Justiça, raro esportivo agora faz patrulhamento rodoviário",
@@ -140,19 +153,6 @@
       "imagem": "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8NXx8c3BvcnRzJTIwY2FyfGVufDB8MHx8fDE3OTg0MDQ3MjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "credito": "Peter Broomfield",
       "credito_link": "https://unsplash.com/@peterbroomfield?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Lançamentos",
-      "titulo": "Concessionária conserta carro novo? Entenda a regra dos 30 dias",
-      "resumo": "Entenda os direitos do consumidor e regras do STJ para consertos demorados ou defeitos",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/auto-servico/concessionaria-conserta-carro-novo-entenda/",
-      "data": "2026-12-29T00:00:22+00:00",
-      "imagem": "https://images.unsplash.com/photo-1494905998402-395d579af36f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTZ8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk4NTA5NzE3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Lance Asper",
-      "credito_link": "https://unsplash.com/@lance_asper?utm_source=cx_car_noticias&utm_medium=referral",
       "fonte_foto": "Unsplash",
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     }
