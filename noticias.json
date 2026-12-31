@@ -2,6 +2,45 @@
   "noticias": [
     {
       "categoria": "Lançamentos",
+      "titulo": "IPVA 2027 com até 30% de desconto: como funciona o maior abatimento do Brasil no Amazonas",
+      "resumo": "Benefício da Lei do Bom Condutor pode ser solicitado, mas reajuste nas alíquotas eleva a base de cálculo para carros a combustão e eletrificados",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/auto-servico/ipva-2027-amazonas-desconto-30-por-cento-bom-condutor-aliquota-calendario/",
+      "data": "2026-12-31T21:00:10+00:00",
+      "imagem": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MXx8c3BvcnRzJTIwY2FyfGVufDB8MHx8fDE3OTg2NzYxODh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Campbell",
+      "credito_link": "https://unsplash.com/@campful?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Lançamentos",
+      "titulo": "Mitsubishi Triton Savana encara trilha pesada e leva até pá no teto por R$ 334.990",
+      "resumo": "Versão aventureira custa R$ 10.000 a mais, mas soma snorkel, proteção contra arranhões e pneus lameiros sem comprometer o conforto no asfalto",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/testes/mitsubishi-triton-savana-impressoes-dirigir-trilha-pa/",
+      "data": "2026-12-31T20:00:52+00:00",
+      "imagem": "https://images.unsplash.com/photo-1553440569-bcc63803a83d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTl8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk4Njc2MTg4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Håkon Sataøen",
+      "credito_link": "https://unsplash.com/@haakon?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Lançamentos",
+      "titulo": "Vinte anos de uso: cinco carros usados que deixam de pagar IPVA em 2027",
+      "resumo": "Do Civic ao Golf, separamos cinco modelos que vão completar 20 anos em 2027 e deixarão de pagar IPVA",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/carros-usados/vinte-anos-de-uso-cinco-carros-usados-que-deixam-de-pagar-ipva-em-2027/",
+      "data": "2026-12-31T18:00:44+00:00",
+      "imagem": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTB8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk4Njc2MTg4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Stefan Rodriguez",
+      "credito_link": "https://unsplash.com/@stefantakespictures?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Lançamentos",
       "titulo": "Geely compra 75% da fábrica da Volvo na Bélgica por R$ 2,2 bilhões",
       "resumo": "Com a venda, fábrica de Ghent passará a produzir modelos de outras marcas do grupo chinês, além dos SUVs da Volvo",
       "fonte": "Quatro Rodas",
@@ -10,6 +49,19 @@
       "imagem": "https://images.unsplash.com/photo-1579508542697-bb18e7d9aeaa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTN8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk4NTY1OTk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "credito": "Ildar Garifullin",
       "credito_link": "https://unsplash.com/@garilens?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Supercarros",
+      "titulo": "Os 20 carros mais rápidos testados pelo Motor1.com Brasil em 2026",
+      "resumo": "Porsche Panamera híbrido lidera o 0 a 100 km/h e os 201 metros; elétricos também se destacam nos testes de aceleração do Motor1",
+      "fonte": "Motor1 Brasil",
+      "link": "https://motor1.uol.com.br/news/820388/ranking-acelera%C3%A7%C3%A3o-carros-mais-rapidos/",
+      "data": "2026-12-31T15:00:00+00:00",
+      "imagem": "https://images.unsplash.com/photo-1508974239320-0a029497e820?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8Mnx8c3VwZXJjYXJ8ZW58MHwwfHx8MTc5ODY3NjE4OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Yuvraj Singh",
+      "credito_link": "https://unsplash.com/@yxvi?utm_source=cx_car_noticias&utm_medium=referral",
       "fonte_foto": "Unsplash",
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     },
@@ -92,45 +144,6 @@
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     },
     {
-      "categoria": "Lançamentos",
-      "titulo": "Renovação da CNH: o que muda para quem tem doença crônica",
-      "resumo": "A avaliação médica pode diminuir o prazo de validade da CNH ou ter restrições, dependendo das limitações provocadas pela condição de saúde",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/auto-servico/renovacao-cnh-doenca-cronica/",
-      "data": "2026-12-31T10:00:11+00:00",
-      "imagem": "https://images.unsplash.com/photo-1592853625601-bb9d23da12fc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjF8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk4NTY1OTk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Kahl Orr",
-      "credito_link": "https://unsplash.com/@kahlorr?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Lançamentos",
-      "titulo": "Por que o airbag não abre em algumas colisões e dispara em outras?",
-      "resumo": "Veja em quais acidentes o airbag pode não abrir, quais falhas comprometem o sistema e como evitar ferimentos",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/auto-servico/por-que-airbag-nao-abre-algumas-colisoes-e-dispara-em-outras/",
-      "data": "2026-12-31T00:00:49+00:00",
-      "imagem": "https://images.unsplash.com/photo-1485291571150-772bcfc10da5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTh8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk4NTg1MTYyfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Samuele Errico Piccarini",
-      "credito_link": "https://unsplash.com/@samuele_piccarini?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Lançamentos",
-      "titulo": "Volvo, BMW e Kia: seis carros híbridos usados com consumo de até 34 km/l",
-      "resumo": "Já é possível levar para casa SUVs híbridos de luxo usados pagando menos que SUVs compactos a combustão zero quilômetro",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/carros-usados/volvo-bmw-e-kia-seis-carros-hibridos-usados-com-consumo-de-ate-34-km-l/",
-      "data": "2026-12-30T22:00:42+00:00",
-      "imagem": "https://images.unsplash.com/photo-1555215695-3004980ad54e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8Mjd8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk4NTg1MTYyfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Jon Koop",
-      "credito_link": "https://unsplash.com/@jon_koop?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
       "categoria": "Supercarros",
       "titulo": "Royal Enfield Hunter, Meteor e Classic 350 podem ganhar câmbio de seis marchas em 2027",
       "resumo": "Site indiano afirma que a montadora está trabalhando em melhorias para sua atual família equipada com o motor J-Series",
@@ -140,19 +153,6 @@
       "imagem": "https://images.unsplash.com/photo-1611740801331-d8b5d6962822?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjB8fHN1cGVyY2FyfGVufDB8MHx8fDE3OTg2NzYxODh8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "credito": "Media Studio Hong Kong",
       "credito_link": "https://unsplash.com/@mediastudiohk?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Supercarros",
-      "titulo": "Confirmado para o Brasil, Denza Z estreia na China mais barato que o previsto",
-      "resumo": "Superesportivo de 1.604 cv da BYD custa o equivalente a R$ 459 mil em seu país de origem",
-      "fonte": "Motor1 Brasil",
-      "link": "https://motor1.uol.com.br/news/820369/esportivo-denza-z-cai-preco/",
-      "data": "2026-12-30T20:00:00+00:00",
-      "imagem": "https://images.unsplash.com/photo-1611651338412-8403fa6e3599?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTF8fHN1cGVyY2FyfGVufDB8MHx8fDE3OTg2NzYxODh8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "redcharlie",
-      "credito_link": "https://unsplash.com/@redcharlie?utm_source=cx_car_noticias&utm_medium=referral",
       "fonte_foto": "Unsplash",
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     }
