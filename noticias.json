@@ -2,6 +2,32 @@
   "noticias": [
     {
       "categoria": "Lançamentos",
+      "titulo": "Omoda QQ terá duas versões no Brasil para acirrar a disputa entre compactos elétricos",
+      "resumo": "Compacto elétrico será mais um rival de BYD Dolphin e Geely EX2 no mercado brasileiro; modelo deverá chegar já nacionalizado",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/carros-eletricos/omoda-qq-tera-duas-versoes-no-brasil-para-acirrar-a-disputa-entre-compactos-eletricos/",
+      "data": "2027-01-01T20:00:27+00:00",
+      "imagem": "https://images.unsplash.com/photo-1485291571150-772bcfc10da5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTh8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk4NzUyNTE2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Samuele Errico Piccarini",
+      "credito_link": "https://unsplash.com/@samuele_piccarini?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Lançamentos",
+      "titulo": "Os cinco carros híbridos mais econômicos testados por Quatro Rodas em 2026",
+      "resumo": "Carros híbridos mais eficientes registraram média acima dos 17 km/l, com o campeão fazendo 25 km/l na cidade",
+      "fonte": "Quatro Rodas",
+      "link": "https://quatrorodas.abril.com.br/noticias/os-cinco-carros-hibridos-mais-economicos-testados-por-quatro-rodas-em-2026/",
+      "data": "2027-01-01T18:00:30+00:00",
+      "imagem": "https://images.unsplash.com/photo-1571607388263-1044f9ea01dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MjB8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk4NzUyNTE2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "credito": "Felipe Simo",
+      "credito_link": "https://unsplash.com/@felipesimo?utm_source=cx_car_noticias&utm_medium=referral",
+      "fonte_foto": "Unsplash",
+      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
+    },
+    {
+      "categoria": "Lançamentos",
       "titulo": "Os cinco carros a combustão mais econômicos testados por Quatro Rodas em 2026",
       "resumo": "Testes de pista revelam os modelos a combustão mais econômicos do Brasil; médias chegam a 15,3 km/l",
       "fonte": "Quatro Rodas",
@@ -114,32 +140,6 @@
       "imagem": "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTJ8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk4ODI2MDI2fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "credito": "Aaron Huber",
       "credito_link": "https://unsplash.com/@aahubs?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Lançamentos",
-      "titulo": "IPVA 2027 com até 30% de desconto: como funciona o maior abatimento do Brasil no Amazonas",
-      "resumo": "Benefício da Lei do Bom Condutor pode ser solicitado, mas reajuste nas alíquotas eleva a base de cálculo para carros a combustão e eletrificados",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/auto-servico/ipva-2027-amazonas-desconto-30-por-cento-bom-condutor-aliquota-calendario/",
-      "data": "2026-12-31T21:00:10+00:00",
-      "imagem": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MXx8c3BvcnRzJTIwY2FyfGVufDB8MHx8fDE3OTg2NzYxODh8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Campbell",
-      "credito_link": "https://unsplash.com/@campful?utm_source=cx_car_noticias&utm_medium=referral",
-      "fonte_foto": "Unsplash",
-      "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
-    },
-    {
-      "categoria": "Lançamentos",
-      "titulo": "Mitsubishi Triton Savana encara trilha pesada e leva até pá no teto por R$ 334.990",
-      "resumo": "Versão aventureira custa R$ 10.000 a mais, mas soma snorkel, proteção contra arranhões e pneus lameiros sem comprometer o conforto no asfalto",
-      "fonte": "Quatro Rodas",
-      "link": "https://quatrorodas.abril.com.br/testes/mitsubishi-triton-savana-impressoes-dirigir-trilha-pa/",
-      "data": "2026-12-31T20:00:52+00:00",
-      "imagem": "https://images.unsplash.com/photo-1553440569-bcc63803a83d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEwNjU4fDB8MXxzZWFyY2h8MTl8fHNwb3J0cyUyMGNhcnxlbnwwfDB8fHwxNzk4Njc2MTg4fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "credito": "Håkon Sataøen",
-      "credito_link": "https://unsplash.com/@haakon?utm_source=cx_car_noticias&utm_medium=referral",
       "fonte_foto": "Unsplash",
       "fonte_foto_link": "https://unsplash.com/?utm_source=cx_car_noticias&utm_medium=referral"
     },
